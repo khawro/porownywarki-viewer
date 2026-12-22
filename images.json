@@ -21129,5 +21129,137 @@
     "description": "Sekcja „Główny właściciel pojazdu” – kod pocztowy, stan cywilny, prawo jazdy oraz walidacja wynikająca z braku obowiązkowego numeru PESEL (bramka UFG; koniec flow).",
     "width": 1170,
     "height": 2532
+  },
+  {
+    "site": "uniqa",
+    "device": "desktop",
+    "step": 1,
+    "tag": "home",
+    "tags": [
+      "home"
+    ],
+    "path": "images/uniqa/desktop/01-landing.webp",
+    "description": "Strona produktowa Ubezpieczenie OC i AC w UNIQA (PL) – zniżka 15% online, cena od 782 zł/rok, atuty i CTA „Oblicz składkę”.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "uniqa",
+    "device": "desktop",
+    "step": 2,
+    "tag": "vehicle",
+    "tags": [
+      "vehicle"
+    ],
+    "path": "images/uniqa/desktop/02-quote-start.webp",
+    "description": "Kalkulator ubezpieczenia OC i AC – pusty ekran startowy („Oblicz składkę w dwie minuty, OC już od 378 zł rocznie!”) z polami numeru rejestracyjnego i daty urodzenia.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "uniqa",
+    "device": "desktop",
+    "step": 3,
+    "tag": "vehicle",
+    "tags": [
+      "vehicle"
+    ],
+    "path": "images/uniqa/desktop/03-quote-start-filled.webp",
+    "description": "Ekran startowy kalkulatora z wpisanym numerem rejestracyjnym (DW12345) i datą urodzenia (15-05-1990).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "uniqa",
+    "device": "desktop",
+    "step": 4,
+    "tag": "vehicle",
+    "tags": [
+      "vehicle"
+    ],
+    "path": "images/uniqa/desktop/04-vehicle-details-filled.webp",
+    "description": "Krok 1 (Pojazd i kierowcy) – wypełnione dane pojazdu w formie chipów (VW Golf VIII 2021, benzyna, 150 KM, Life Manual), daty, przebieg 45 000 km oraz panel zniżki 15% online.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "uniqa",
+    "device": "desktop",
+    "step": 5,
+    "tag": "driver",
+    "tags": [
+      "driver",
+      "details"
+    ],
+    "path": "images/uniqa/desktop/05-owner-pesel-required.webp",
+    "description": "Sekcja „Dane właściciela” – obowiązkowa bramka numeru PESEL („Pole jest wymagane”, przycisk „Sprawdź w UFG”) blokująca przejście do wyceny (koniec flow).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "uniqa",
+    "device": "mobile",
+    "step": 1,
+    "tag": "home",
+    "tags": [
+      "home"
+    ],
+    "path": "images/uniqa/mobile/01-landing.webp",
+    "description": "Strona produktowa Ubezpieczenie OC i AC w UNIQA (PL) – dodatkowa zniżka -15% online, cena od 782 zł/rok i CTA „Oblicz składkę”.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "uniqa",
+    "device": "mobile",
+    "step": 2,
+    "tag": "vehicle",
+    "tags": [
+      "vehicle"
+    ],
+    "path": "images/uniqa/mobile/02-quote-start.webp",
+    "description": "Kalkulator ubezpieczenia OC i AC – pusty ekran startowy (pakiet OC od 378 zł/rok) z polami numeru rejestracyjnego i daty urodzenia.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "uniqa",
+    "device": "mobile",
+    "step": 3,
+    "tag": "vehicle",
+    "tags": [
+      "vehicle"
+    ],
+    "path": "images/uniqa/mobile/03-quote-start-filled.webp",
+    "description": "Ekran startowy kalkulatora z wpisanym numerem rejestracyjnym (DW12345) i datą urodzenia (15-05-1990).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "uniqa",
+    "device": "mobile",
+    "step": 4,
+    "tag": "vehicle",
+    "tags": [
+      "vehicle"
+    ],
+    "path": "images/uniqa/mobile/04-vehicle-details-filled.webp",
+    "description": "Krok 1 (Pojazd i kierowcy) – wypełnione dane pojazdu w chipach (VW Golf VIII 2021, benzyna, 150 KM, 5 drzwi hatchback), data startu polisy i przebieg 45 000 km.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "uniqa",
+    "device": "mobile",
+    "step": 5,
+    "tag": "driver",
+    "tags": [
+      "driver",
+      "details"
+    ],
+    "path": "images/uniqa/mobile/05-owner-pesel-required.webp",
+    "description": "Sekcja „Dane właściciela” – obowiązkowa bramka numeru PESEL („Pole jest wymagane”) zatrzymująca flow przed kalkulacją oferty.",
+    "width": 1170,
+    "height": 2532
   }
 ]
