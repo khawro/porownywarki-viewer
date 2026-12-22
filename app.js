@@ -37,6 +37,7 @@
     manypets: "ManyPets",
     dalma: "Dalma",
     hippo: "Hippo",
+    laka: "Laka",
   };
 
   // Rynek przechwyconego flow (kraj strony/aplikacji). Każdy nowy site → dopisz tutaj.
@@ -78,6 +79,7 @@
     manypets: "GB",
     dalma: "DE",
     hippo: "US",
+    laka: "GB",
   };
 
   // Strony ukryte w galerii (pliki i wpisy w images.json zostają). Aby przywrócić — usuń id z listy.

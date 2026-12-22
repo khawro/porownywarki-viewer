@@ -19086,5 +19086,660 @@
     "description": "Dalsza część listy ofert partnerskich (Homeowners of America $219.08/mies., Annex Risk $306.69/mies., Liberty Mutual $361.33/mies.) – zamiast bezpośredniego checkoutu online Hippo wyświetla bramkę „Request call” / przekierowanie do partnerów.",
     "width": 1170,
     "height": 2532
+  },
+  {
+    "site": "laka",
+    "device": "desktop",
+    "step": 1,
+    "tag": "home",
+    "tags": [
+      "home"
+    ],
+    "path": "images/laka/desktop/01-landing.webp",
+    "description": "Strona główna Laka (UK) – ubezpieczenie rowerów w modelu collective cover, oceny Trustpilot, 100 000+ rowerzystów i CTA „Get a quote”.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "laka",
+    "device": "desktop",
+    "step": 2,
+    "tag": "vehicle",
+    "tags": [
+      "vehicle"
+    ],
+    "path": "images/laka/desktop/02-vehicle-type.webp",
+    "description": "Kalkulator – wybór rodzaju jednośladu („What would you like to insure?”): Bike lub E-bike.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "laka",
+    "device": "desktop",
+    "step": 3,
+    "tag": "vehicle",
+    "tags": [
+      "vehicle"
+    ],
+    "path": "images/laka/desktop/03-bike-type.webp",
+    "description": "Dane roweru – wybór typu roweru (Road Bike).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "laka",
+    "device": "desktop",
+    "step": 4,
+    "tag": "vehicle",
+    "tags": [
+      "vehicle"
+    ],
+    "path": "images/laka/desktop/04-bike-value.webp",
+    "description": "Dane roweru – podanie wartości nowego roweru (£1,500).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "laka",
+    "device": "desktop",
+    "step": 5,
+    "tag": "vehicle",
+    "tags": [
+      "vehicle"
+    ],
+    "path": "images/laka/desktop/05-multi-bike.webp",
+    "description": "Podsumowanie listy rowerów („Are these all of your bikes?”) z informacją o zniżce 50% na każdy kolejny rower.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "laka",
+    "device": "desktop",
+    "step": 6,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/laka/desktop/06-postcode.webp",
+    "description": "Dane lokalizacji – podanie kodu pocztowego w UK (SW1A 1AA).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "laka",
+    "device": "desktop",
+    "step": 7,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/laka/desktop/07-plan-comparison-top.webp",
+    "description": "Oferty – porównanie planów Core (Theft, ok. £8.63/mies.) i Complete (Theft & Damage, ok. £15.33/mies.) z tabelą zakresu.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "laka",
+    "device": "desktop",
+    "step": 8,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/laka/desktop/08-plan-comparison-scrolled.webp",
+    "description": "Oferty – dalsza część tabeli porównawczej (wyścigi, OC, rower zastępczy) oraz sekcja „Exclusively Laka” (collective cover, max £16.48/mies.).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "laka",
+    "device": "desktop",
+    "step": 9,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/laka/desktop/09-addon-race-travel.webp",
+    "description": "Dodatek opcjonalny – pakiet „Race & Travel Bundle” (ochrona na świecie do 120 dni, wyścigi z licencją; ok. £9.01/mies., max £9.79/mies.).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "laka",
+    "device": "desktop",
+    "step": 10,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/laka/desktop/10-addon-injury.webp",
+    "description": "Dodatek opcjonalny – „Injury Cover” (osobna polisa NNW dla aktywnego trybu życia; ok. £5.00/mies., max £15.00/mies.).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "laka",
+    "device": "desktop",
+    "step": 11,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/laka/desktop/11-email.webp",
+    "description": "Zapisanie wyceny – podanie adresu e-mail i opcjonalna zgoda na komunikację społeczności Laka.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "laka",
+    "device": "desktop",
+    "step": 12,
+    "tag": "vehicle",
+    "tags": [
+      "vehicle"
+    ],
+    "path": "images/laka/desktop/12-other-gear.webp",
+    "description": "Pytanie o dodatkowy sprzęt („Got any other gear?”) – czy dodać akcesoria i odzież (zapięcie, kask, buty).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "laka",
+    "device": "desktop",
+    "step": 13,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/laka/desktop/13-storage-location.webp",
+    "description": "Przechowywanie roweru w domu – wybór typu miejsca: Private, Communal lub Public location.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "laka",
+    "device": "desktop",
+    "step": 14,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/laka/desktop/14-storage-specific.webp",
+    "description": "Przechowywanie roweru – doprecyzowanie miejsca prywatnego (Inside Home).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "laka",
+    "device": "desktop",
+    "step": 15,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/laka/desktop/15-locking-rules.webp",
+    "description": "Zasady zabezpieczania roweru („A few things worth knowing...”) – wymogi w domu i poza domem (zapięcie Sold Secure Gold).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "laka",
+    "device": "desktop",
+    "step": 16,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/laka/desktop/16-declaration-1-lock.webp",
+    "description": "Oświadczenia polisowe (1/4) – pytanie o posiadanie zapięcia Sold Secure Gold lub wyższego.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "laka",
+    "device": "desktop",
+    "step": 17,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/laka/desktop/17-declaration-2-claims.webp",
+    "description": "Oświadczenia polisowe (2/4) – pytanie o co najmniej dwie szkody rowerowe w ostatnich 3 latach.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "laka",
+    "device": "desktop",
+    "step": 18,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/laka/desktop/18-declaration-3-cancelled.webp",
+    "description": "Oświadczenia polisowe (3/4) – pytanie o wcześniejsze wypowiedzenie polisy przez ubezpieczyciela.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "laka",
+    "device": "desktop",
+    "step": 19,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/laka/desktop/19-declaration-4-convictions.webp",
+    "description": "Oświadczenia polisowe (4/4) – pytanie o wyroki karne lub toczące się postępowania.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "laka",
+    "device": "desktop",
+    "step": 20,
+    "tag": "vehicle",
+    "tags": [
+      "vehicle",
+      "checkout"
+    ],
+    "path": "images/laka/desktop/20-make-model.webp",
+    "description": "Finalizacja danych roweru – pola marki i modelu (Make / Model).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "laka",
+    "device": "desktop",
+    "step": 21,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/laka/desktop/21-summary-top.webp",
+    "description": "Podsumowanie i checkout – panel „Your Price” (ok. £15.33/mies., max £16.48/mies., wyjaśnienie modelu collective), „Your Cover” i „Your Gear” (Canyon Endurace).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "laka",
+    "device": "desktop",
+    "step": 22,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/laka/desktop/22-summary-details-form.webp",
+    "description": "Checkout – data startu polisy, pusty formularz danych osobowych i adresu oraz sekcja tworzenia konta („Create Account”).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "laka",
+    "device": "desktop",
+    "step": 23,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/laka/desktop/23-summary-details-filled.webp",
+    "description": "Checkout – wypełnione dane właściciela (Alex Smith, Londyn SW1A 1AA) i zamaskowane hasło do konta.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "laka",
+    "device": "desktop",
+    "step": 24,
+    "tag": "payment",
+    "tags": [
+      "payment",
+      "checkout"
+    ],
+    "path": "images/laka/desktop/24-payment-stripe-card.webp",
+    "description": "Płatność – „Your payment details” (karta płatnicza przez Stripe, bez obciążenia dzisiaj) i przycisk „Activate Cover”.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "laka",
+    "device": "mobile",
+    "step": 1,
+    "tag": "home",
+    "tags": [
+      "home"
+    ],
+    "path": "images/laka/mobile/01-landing.webp",
+    "description": "Strona główna Laka (UK) – „Bike insurance for every rider”, oceny Trustpilot, zero excess i CTA „Get your price”.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "laka",
+    "device": "mobile",
+    "step": 2,
+    "tag": "vehicle",
+    "tags": [
+      "vehicle"
+    ],
+    "path": "images/laka/mobile/02-vehicle-type.webp",
+    "description": "Kalkulator – wybór rodzaju jednośladu („What would you like to insure?”): Bike lub E-bike.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "laka",
+    "device": "mobile",
+    "step": 3,
+    "tag": "vehicle",
+    "tags": [
+      "vehicle"
+    ],
+    "path": "images/laka/mobile/03-bike-type.webp",
+    "description": "Dane roweru – wybór typu roweru i odznaka Trustpilot („Best Cycle Insurance Provider”).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "laka",
+    "device": "mobile",
+    "step": 4,
+    "tag": "vehicle",
+    "tags": [
+      "vehicle"
+    ],
+    "path": "images/laka/mobile/04-bike-value.webp",
+    "description": "Dane roweru – podanie wartości nowego roweru (£1,500).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "laka",
+    "device": "mobile",
+    "step": 5,
+    "tag": "vehicle",
+    "tags": [
+      "vehicle"
+    ],
+    "path": "images/laka/mobile/05-multi-bike.webp",
+    "description": "Podsumowanie listy rowerów („Are these all of your bikes?”) ze zniżką 50% na kolejne rowery.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "laka",
+    "device": "mobile",
+    "step": 6,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/laka/mobile/06-postcode.webp",
+    "description": "Dane lokalizacji – kod pocztowy w UK (SW1A 1AA) i opinia klienta.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "laka",
+    "device": "mobile",
+    "step": 7,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/laka/mobile/07-plans-top.webp",
+    "description": "Oferty – przełącznik planów Core (ok. £8.63/mies.) i Complete (Theft & Damage, ok. £15.33/mies.) z polem kodu promocyjnego.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "laka",
+    "device": "mobile",
+    "step": 8,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/laka/mobile/08-plans-breakdown.webp",
+    "description": "Oferty – tabela porównawcza „What's covered?” (kradzież, uszkodzenie, akcesoria, podróże, wyścigi).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "laka",
+    "device": "mobile",
+    "step": 9,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/laka/mobile/09-addon-race-travel.webp",
+    "description": "Dodatek opcjonalny – „Race & Travel Bundle” (ochrona na świecie do 120 dni, wyścigi; ok. £9.01/mies., max £9.79/mies.).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "laka",
+    "device": "mobile",
+    "step": 10,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/laka/mobile/10-addon-injury.webp",
+    "description": "Dodatek opcjonalny – „Injury Cover” (osobna polisa NNW; ok. £5.00/mies., max £15.00/mies.).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "laka",
+    "device": "mobile",
+    "step": 11,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/laka/mobile/11-email.webp",
+    "description": "Zapisanie wyceny – podanie adresu e-mail i opcjonalna zgoda marketingowa.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "laka",
+    "device": "mobile",
+    "step": 12,
+    "tag": "vehicle",
+    "tags": [
+      "vehicle"
+    ],
+    "path": "images/laka/mobile/12-other-gear.webp",
+    "description": "Pytanie o dodatkowy sprzęt („Got any other gear?”) – akcesoria i odzież lub tylko rower.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "laka",
+    "device": "mobile",
+    "step": 13,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/laka/mobile/13-storage-location.webp",
+    "description": "Przechowywanie roweru w domu – wybór typu miejsca: Private, Communal lub Public location.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "laka",
+    "device": "mobile",
+    "step": 14,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/laka/mobile/14-storage-inside-home.webp",
+    "description": "Przechowywanie roweru – doprecyzowanie miejsca prywatnego (Inside Home).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "laka",
+    "device": "mobile",
+    "step": 15,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/laka/mobile/15-locking-rules.webp",
+    "description": "Zasady zabezpieczania roweru („A few things worth knowing...”) – wymagania w domu i poza domem (Sold Secure Gold).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "laka",
+    "device": "mobile",
+    "step": 16,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/laka/mobile/16-declaration-lock.webp",
+    "description": "Oświadczenia polisowe (1/4) – pytanie o zapięcie klasy Sold Secure Gold lub wyższej.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "laka",
+    "device": "mobile",
+    "step": 17,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/laka/mobile/17-declaration-claims.webp",
+    "description": "Oświadczenia polisowe (2/4) – pytanie o co najmniej dwie szkody rowerowe w ostatnich 3 latach.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "laka",
+    "device": "mobile",
+    "step": 18,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/laka/mobile/18-declaration-cancelled.webp",
+    "description": "Oświadczenia polisowe (3/4) – pytanie o wcześniejsze wypowiedzenie polisy przez ubezpieczyciela.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "laka",
+    "device": "mobile",
+    "step": 19,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/laka/mobile/19-declaration-convictions.webp",
+    "description": "Oświadczenia polisowe (4/4) – pytanie o wyroki karne lub toczące się postępowania.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "laka",
+    "device": "mobile",
+    "step": 20,
+    "tag": "vehicle",
+    "tags": [
+      "vehicle",
+      "checkout"
+    ],
+    "path": "images/laka/mobile/20-make-model.webp",
+    "description": "Finalizacja danych roweru – pusty formularz marki i modelu (Make / Model).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "laka",
+    "device": "mobile",
+    "step": 21,
+    "tag": "vehicle",
+    "tags": [
+      "vehicle",
+      "checkout"
+    ],
+    "path": "images/laka/mobile/21-make-model-filled.webp",
+    "description": "Finalizacja danych roweru – wpisana marka i model (Canyon Endurace).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "laka",
+    "device": "mobile",
+    "step": 22,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/laka/mobile/22-summary-top.webp",
+    "description": "Podsumowanie i checkout – „Your Price” (ok. £15.33/mies., max £16.48/mies.), wyjaśnienie modelu collective oraz karta „Your Cover”.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "laka",
+    "device": "mobile",
+    "step": 23,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/laka/mobile/23-details-form.webp",
+    "description": "Checkout – pusty formularz „Your Details” (imię, nazwisko, data urodzenia, adres).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "laka",
+    "device": "mobile",
+    "step": 24,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/laka/mobile/24-details-filled.webp",
+    "description": "Checkout – wypełniony formularz „Your Details” (Alex Smith, 15/05/1990, Buckingham Palace, London SW1A 1AA).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "laka",
+    "device": "mobile",
+    "step": 25,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/laka/mobile/25-account-password-masked.webp",
+    "description": "Checkout – sekcja „Create Account” z adresem e-mail i zamaskowanym hasłem oraz podsumowaniem ceny w stopce.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "laka",
+    "device": "mobile",
+    "step": 26,
+    "tag": "payment",
+    "tags": [
+      "payment",
+      "checkout"
+    ],
+    "path": "images/laka/mobile/26-payment-stripe.webp",
+    "description": "Płatność – „Your payment details” (karta przez Stripe, brak opłaty dzisiaj) i przycisk „Activate Cover”.",
+    "width": 1170,
+    "height": 2532
   }
 ]

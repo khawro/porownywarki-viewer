@@ -2,7 +2,7 @@
 
 Statyczna web-aplikacja (styl Mobbin) do podglądu screenshotów flow OC:
 
-- **Rankomat**, **Kiosk Polis**, **Insurify**, **NerdWallet**, **Lemonade**, **Mubi**, **GoCompare**, **The Zebra**, **Beesafe**, **Link4**, **Policygenius**, **Marshmallow**, **Getsafe**, **Feather**, **Compare the Market**, **Confused.com**, **Root Insurance**, **Progressive**, **Hedvig**, **Trasti**, **Warta**, **Ominimo**, **Pevno**, **Redclick**, **Klik.cz**, **Rixo.cz**, **Lovys**, **Pillow.cz**, **Jerry**, **Hugo**, **Cleverea**, **CHECK24**, **Poliseo**, **ManyPets**, **Dalma**, **Hippo**
+- **Rankomat**, **Kiosk Polis**, **Insurify**, **NerdWallet**, **Lemonade**, **Mubi**, **GoCompare**, **The Zebra**, **Beesafe**, **Link4**, **Policygenius**, **Marshmallow**, **Getsafe**, **Feather**, **Compare the Market**, **Confused.com**, **Root Insurance**, **Progressive**, **Hedvig**, **Trasti**, **Warta**, **Ominimo**, **Pevno**, **Redclick**, **Klik.cz**, **Rixo.cz**, **Lovys**, **Pillow.cz**, **Jerry**, **Hugo**, **Cleverea**, **CHECK24**, **Poliseo**, **ManyPets**, **Dalma**, **Hippo**, **Laka**
 - przy nazwie strony flaga kraju rynku (🇵🇱 Polska, 🇺🇸 USA, 🇬🇧 UK, 🇩🇪 Niemcy, 🇸🇪 Szwecja, 🇨🇿 Czechy, 🇫🇷 Francja) — na kartach, w nagłówku flow, w chipach i w panelu bocznym
 - osobno **Desktop** i **Mobile**; w trybie Mobile nie ma stron bez ekranów mobile (i odwrotnie) — liczone z `images.json`
 - we flow: poprzedni / następny ekran (przyciski ‹ ›, strzałki ← →, swipe) z licznikiem „N / total”; klik w ekran otwiera powiększony podgląd (Esc zamyka)
@@ -208,3 +208,7 @@ Dalma (https://www.dalma.co/en-de) — ubezpieczenie dla zwierząt na rynek niem
 ### Hippo
 
 Hippo (https://www.hippo.com/) — amerykański insurtech ubezpieczeń domu (US). Kalkulator wyceny nieruchomości z prefillem danych z baz publicznych: adres, poziom ochrony, typ nieruchomości i lokatorzy, start polisy, preferencja pakietu auto, dane właściciela, 3-krokowy podgląd parametrów domu (ogólne, ściany/fundamenty, dach z ikonami) oraz lista ofert partnerskich (Progressive, Homeowners of America, Annex Risk, Liberty Mutual, Farmers) z bramką „Request call” / przekierowaniem zamiast bezpośredniego checkoutu online. Desktop 12 kroków, mobile 12 — `images/hippo/{desktop,mobile}/`.
+
+### Laka
+
+Laka (https://laka.co/gb) — brytyjski insurtech ubezpieczeń rowerowych (UK) działający w modelu collective cover (zmienna składka miesięczna z górnym limitem). Pełny flow wyceny i checkoutu dla roweru szosowego (Canyon Endurace, £1,500): wybór typu i wartości roweru, zniżka 50% na kolejne rowery, kod pocztowy, porównanie planów Core (ok. £8.63/mies.) i Complete (ok. £15.33/mies., max £16.48/mies.), dodatki Race & Travel Bundle oraz Injury Cover, zasady przechowywania i zapięcia Sold Secure Gold, 4 oświadczenia polisowe, podsumowanie z formularzem danych i tworzeniem konta oraz ekran płatności kartą (Stripe). Desktop 24 kroki, mobile 26 — `images/laka/{desktop,mobile}/`.
