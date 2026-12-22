@@ -20297,5 +20297,278 @@
     "description": "Płatność – rozwinięty formularz SEPA Lastschrift (posiadacz rachunku, IBAN) i przycisk „Jetzt beitragspflichtig beantragen”.",
     "width": 1170,
     "height": 2532
+  },
+  {
+    "site": "inshared",
+    "device": "desktop",
+    "step": 1,
+    "tag": "home",
+    "tags": [
+      "home"
+    ],
+    "path": "images/inshared/desktop/01-landing.webp",
+    "description": "Strona główna InShared (NL) – Autoverzekering „Beste uit de test”, CTA „Bereken uw premie” i skróty do innych ubezpieczeń.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "inshared",
+    "device": "desktop",
+    "step": 2,
+    "tag": "vehicle",
+    "tags": [
+      "vehicle"
+    ],
+    "path": "images/inshared/desktop/02-quote-start.webp",
+    "description": "Kalkulator (krok 1: Berekenen) – formularz „Premie Autoverzekering berekenen” z polem numeru rejestracyjnego (kenteken) lub ręcznym wyborem auta.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "inshared",
+    "device": "desktop",
+    "step": 3,
+    "tag": "vehicle",
+    "tags": [
+      "vehicle"
+    ],
+    "path": "images/inshared/desktop/03-quote-form-car.webp",
+    "description": "Dane pojazdu – ręczny wybór auta: rok i miesiąc produkcji (czerwiec 2021), marka (Volkswagen), model (Golf) i wersja (1.0 TSI 110pk Life).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "inshared",
+    "device": "desktop",
+    "step": 4,
+    "tag": "driver",
+    "tags": [
+      "driver"
+    ],
+    "path": "images/inshared/desktop/04-quote-form-driver.webp",
+    "description": "Dane kierowcy („Uw gegevens”) – kod pocztowy (1012 AB), lata bezszkodowe (5), roczny przebieg (<15 000 km), skład gospodarstwa i data urodzenia.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "inshared",
+    "device": "desktop",
+    "step": 5,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/inshared/desktop/05-coverage-top.webp",
+    "description": "Oferty („Kies uw dekking”) – porównanie 4 pakietów dla VW Golfa: WA (63,86 €/mies.), Beperkt Casco (83,10 €/mies.), Beperkt Casco EXTRA (94,95 €/mies.) i Allrisk (122,18 €/mies.).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "inshared",
+    "device": "desktop",
+    "step": 6,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/inshared/desktop/06-coverage-breakdown.webp",
+    "description": "Oferty – dalsza część tabeli zakresu, wyjaśnienie braku zniżki dla drugiego auta oraz wybór udziału własnego (Eigen risico: 0 € / 135 € / 300 €).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "inshared",
+    "device": "desktop",
+    "step": 7,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/inshared/desktop/07-coverage-addons.webp",
+    "description": "Dodatki opcjonalne („Breid uw verzekering uit”) – Schadeverzekering Inzittenden, Pechhulp (NL / Europa), pomoc prawna, NNW oraz podsumowanie składki miesięcznej (122,18 €).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "inshared",
+    "device": "desktop",
+    "step": 8,
+    "tag": "vehicle",
+    "tags": [
+      "vehicle"
+    ],
+    "path": "images/inshared/desktop/08-quote-form-kenteken.webp",
+    "description": "Powrót do formularza z wpisanym holenderskim numerem rejestracyjnym (K-479-HG) wymaganym do przejścia do złożenia wniosku.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "inshared",
+    "device": "desktop",
+    "step": 9,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/inshared/desktop/09-aanvragen-verzekeringsgegevens.webp",
+    "description": "Checkout (krok 2: Aanvragen) – formularz „Verzekeringsgegevens” z obowiązkowym polem holenderskiego kodu RDW Meldcode, datą startu i właścicielem pojazdu.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "inshared",
+    "device": "desktop",
+    "step": 10,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/inshared/desktop/10-aanvragen-meldcode-error.webp",
+    "description": "Checkout – twarda blokada walidacji RDW Meldcode (4 ostatnie cyfry VIN muszą zgadzać się z numerem rejestracyjnym w rejestrze RDW), co zatrzymuje dalszy checkout.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "inshared",
+    "device": "mobile",
+    "step": 1,
+    "tag": "home",
+    "tags": [
+      "home"
+    ],
+    "path": "images/inshared/mobile/01-landing.webp",
+    "description": "Strona główna InShared (NL) – odznaka „Beste uit de test”, pole numeru rejestracyjnego (NL) i CTA „Bereken uw premie”.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "inshared",
+    "device": "mobile",
+    "step": 2,
+    "tag": "vehicle",
+    "tags": [
+      "vehicle"
+    ],
+    "path": "images/inshared/mobile/02-quote-start.webp",
+    "description": "Kalkulator – „Premie Autoverzekering berekenen”, pole kenteken z opcją „Ik weet het kenteken niet” oraz początek sekcji danych kierowcy.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "inshared",
+    "device": "mobile",
+    "step": 3,
+    "tag": "vehicle",
+    "tags": [
+      "vehicle"
+    ],
+    "path": "images/inshared/mobile/03-quote-form-car.webp",
+    "description": "Dane pojazdu – ręczny wybór VW Golf 1.0 TSI 110pk Life (czerwiec 2021) z ilustracją auta.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "inshared",
+    "device": "mobile",
+    "step": 4,
+    "tag": "driver",
+    "tags": [
+      "driver"
+    ],
+    "path": "images/inshared/mobile/04-quote-form-driver.webp",
+    "description": "Dane kierowcy – kod pocztowy (1012 AB), 5 lat bezszkodowych, przebieg <15 000 km, 2 dorosłych, główny kierowca i data urodzenia.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "inshared",
+    "device": "mobile",
+    "step": 5,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/inshared/mobile/05-coverage-top.webp",
+    "description": "Oferty („Kies uw dekking”) – karta WA (54,36 €/mies., najpopularniejszy dla podobnego auta) oraz początek Beperkt Casco (70,56 €/mies.).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "inshared",
+    "device": "mobile",
+    "step": 6,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/inshared/mobile/06-coverage-breakdown.webp",
+    "description": "Oferty – karty wyższych pakietów: Beperkt Casco EXTRA (81,50 €/mies.) oraz Allrisk (103,75 €/mies.).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "inshared",
+    "device": "mobile",
+    "step": 7,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/inshared/mobile/07-addons-extra-dekkingen.webp",
+    "description": "Konfiguracja – wybór udziału własnego (Eigen risico: 0 € / 135 € / 300 €) oraz dodatki „Extra dekkingen” (Inzittenden +5,86 €, Pechhulp +4,80 €).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "inshared",
+    "device": "mobile",
+    "step": 8,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/inshared/mobile/08-addons-aanvullende-verzekeringen.webp",
+    "description": "Dodatki „Aanvullende verzekeringen” (pomoc prawna +5,25 €, NNW +3,29 € / +2,25 €) oraz komunikat, że do zawarcia polisy wymagany jest numer rejestracyjny.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "inshared",
+    "device": "mobile",
+    "step": 9,
+    "tag": "vehicle",
+    "tags": [
+      "vehicle"
+    ],
+    "path": "images/inshared/mobile/09-quote-form-kenteken.webp",
+    "description": "Wpisanie holenderskiego numeru rejestracyjnego (K-479-HG) w formularzu auta, aby odblokować przejście do wniosku.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "inshared",
+    "device": "mobile",
+    "step": 10,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/inshared/mobile/10-coverage-maandbedrag-ga-verder.webp",
+    "description": "Podsumowanie wyceny („Uw maandbedrag” 122,18 €/mies.) – codzienne wypowiedzenie, przycisk „Ga verder”, wysyłka wyceny e-mailem i znak Thuiswinkel Waarborg.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "inshared",
+    "device": "mobile",
+    "step": 11,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/inshared/mobile/11-aanvragen-verzekeringsgegevens-meldcode.webp",
+    "description": "Checkout (krok 2: Aanvragen) – formularz „Verzekeringsgegevens” z obowiązkową bramką holenderskiego kodu RDW Meldcode (4 ostatnie cyfry VIN), na której flow się zatrzymuje.",
+    "width": 1170,
+    "height": 2532
   }
 ]

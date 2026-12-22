@@ -39,6 +39,7 @@
     hippo: "Hippo",
     laka: "Laka",
     allianzdirect: "Allianz Direct",
+    inshared: "InShared",
   };
 
   // Rynek przechwyconego flow (kraj strony/aplikacji). Każdy nowy site → dopisz tutaj.
@@ -82,6 +83,7 @@
     hippo: "US",
     laka: "GB",
     allianzdirect: "DE",
+    inshared: "NL",
   };
 
   // Strony ukryte w galerii (pliki i wpisy w images.json zostają). Aby przywrócić — usuń id z listy.
@@ -106,6 +108,7 @@
     CZ: { flag: "\u{1F1E8}\u{1F1FF}", name: "Czechy" },
     FR: { flag: "\u{1F1EB}\u{1F1F7}", name: "Francja" },
     ES: { flag: "\u{1F1EA}\u{1F1F8}", name: "Hiszpania" },
+    NL: { flag: "\u{1F1F3}\u{1F1F1}", name: "Holandia" },
   };
 
   const TAG_LABELS = {

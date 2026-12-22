@@ -2,7 +2,7 @@
 
 Statyczna web-aplikacja (styl Mobbin) do podglądu screenshotów flow OC:
 
-- **Rankomat**, **Kiosk Polis**, **Insurify**, **NerdWallet**, **Lemonade**, **Mubi**, **GoCompare**, **The Zebra**, **Beesafe**, **Link4**, **Policygenius**, **Marshmallow**, **Getsafe**, **Feather**, **Compare the Market**, **Confused.com**, **Root Insurance**, **Progressive**, **Hedvig**, **Trasti**, **Warta**, **Ominimo**, **Pevno**, **Redclick**, **Klik.cz**, **Rixo.cz**, **Lovys**, **Pillow.cz**, **Jerry**, **Hugo**, **Cleverea**, **CHECK24**, **Poliseo**, **ManyPets**, **Dalma**, **Hippo**, **Laka**, **Allianz Direct**
+- **Rankomat**, **Kiosk Polis**, **Insurify**, **NerdWallet**, **Lemonade**, **Mubi**, **GoCompare**, **The Zebra**, **Beesafe**, **Link4**, **Policygenius**, **Marshmallow**, **Getsafe**, **Feather**, **Compare the Market**, **Confused.com**, **Root Insurance**, **Progressive**, **Hedvig**, **Trasti**, **Warta**, **Ominimo**, **Pevno**, **Redclick**, **Klik.cz**, **Rixo.cz**, **Lovys**, **Pillow.cz**, **Jerry**, **Hugo**, **Cleverea**, **CHECK24**, **Poliseo**, **ManyPets**, **Dalma**, **Hippo**, **Laka**, **Allianz Direct**, **InShared**
 - przy nazwie strony flaga kraju rynku (🇵🇱 Polska, 🇺🇸 USA, 🇬🇧 UK, 🇩🇪 Niemcy, 🇸🇪 Szwecja, 🇨🇿 Czechy, 🇫🇷 Francja) — na kartach, w nagłówku flow, w chipach i w panelu bocznym
 - osobno **Desktop** i **Mobile**; w trybie Mobile nie ma stron bez ekranów mobile (i odwrotnie) — liczone z `images.json`
 - we flow: poprzedni / następny ekran (przyciski ‹ ›, strzałki ← →, swipe) z licznikiem „N / total”; klik w ekran otwiera powiększony podgląd (Esc zamyka)
@@ -216,3 +216,7 @@ Laka (https://laka.co/gb) — brytyjski insurtech ubezpieczeń rowerowych (UK) d
 ### Allianz Direct
 
 Allianz Direct (https://www.allianzdirect.de/) — niemiecki direct ubezpieczeń komunikacyjnych (DE). Pełny flow kalkulatora Kfz-Versicherung i checkoutu dla VW Golf VIII 1.5 TSI: wybór pojazdu (HSN/TSN lub marka/model), dane kierowcy i klasa SF, użytkowanie i finansowanie, konfiguracja oferty (Haftpflicht / Teilkasko Direct i Direct Plus), pełny checkout (e-mail, dane osobowe, adres, telefon, VIN/FIN, dotychczasowy ubezpieczyciel, tablice i przebieg), podsumowanie oraz wybór płatności (SEPA Lastschrift z IBAN, PayPal, karta, Apple Pay, Google Pay). Desktop 20 kroków, mobile 22 — `images/allianzdirect/{desktop,mobile}/`.
+
+### InShared
+
+InShared (https://www.inshared.nl/) — holenderski direct self-service (NL). Kalkulator Autoverzekering dla VW Golfa 1.0 TSI (2021): wybór auta ręcznie lub po numerze rejestracyjnym (kenteken), dane kierowcy, porównanie 4 pakietów (WA, Beperkt Casco, Beperkt Casco EXTRA, Allrisk), konfiguracja udziału własnego (Eigen risico) i dodatków (Inzittenden, Pechhulp, pomoc prawna, NNW) oraz pierwszy krok checkoutu („Aanvragen”), gdzie flow zatrzymuje się na obowiązkowej bramce holenderskiego kodu RDW Meldcode. Desktop 10 kroków, mobile 11 — `images/inshared/{desktop,mobile}/`.
