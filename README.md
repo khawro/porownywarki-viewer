@@ -2,7 +2,7 @@
 
 Statyczna web-aplikacja (styl Mobbin) do podglądu screenshotów flow OC:
 
-- **Rankomat**, **Kiosk Polis**, **Insurify**, **NerdWallet**, **Lemonade**, **Mubi**, **GoCompare**, **The Zebra**, **Beesafe**, **Link4**, **Policygenius**, **Marshmallow**, **Getsafe**, **Feather**, **Compare the Market**, **Confused.com**, **Root Insurance**, **Progressive**, **Hedvig**, **Trasti**, **Warta**, **Ominimo**, **Pevno**, **Redclick**, **Klik.cz**, **Rixo.cz**, **Lovys**, **Pillow.cz**, **Jerry**, **Hugo**, **Cleverea**, **CHECK24**, **Poliseo**, **ManyPets**, **Dalma**, **Hippo**, **Laka**, **Allianz Direct**, **InShared**, **CUK Ubezpieczenia**, **Punkta**
+- **Rankomat**, **Kiosk Polis**, **Insurify**, **NerdWallet**, **Lemonade**, **Mubi**, **GoCompare**, **The Zebra**, **Beesafe**, **Link4**, **Policygenius**, **Marshmallow**, **Getsafe**, **Feather**, **Compare the Market**, **Confused.com**, **Root Insurance**, **Progressive**, **Hedvig**, **Trasti**, **Warta**, **Ominimo**, **Pevno**, **Redclick**, **Klik.cz**, **Rixo.cz**, **Lovys**, **Pillow.cz**, **Jerry**, **Hugo**, **Cleverea**, **CHECK24**, **Poliseo**, **ManyPets**, **Dalma**, **Hippo**, **Laka**, **Allianz Direct**, **InShared**, **CUK Ubezpieczenia**, **Punkta**, **Wygodnie.pl**
 - przy nazwie strony flaga kraju rynku (🇵🇱 Polska, 🇺🇸 USA, 🇬🇧 UK, 🇩🇪 Niemcy, 🇸🇪 Szwecja, 🇨🇿 Czechy, 🇫🇷 Francja) — na kartach, w nagłówku flow, w chipach i w panelu bocznym
 - osobno **Desktop** i **Mobile**; w trybie Mobile nie ma stron bez ekranów mobile (i odwrotnie) — liczone z `images.json`
 - we flow: poprzedni / następny ekran (przyciski ‹ ›, strzałki ← →, swipe) z licznikiem „N / total”; klik w ekran otwiera powiększony podgląd (Esc zamyka)
@@ -228,3 +228,7 @@ CUK Ubezpieczenia (https://cuk.pl/) — polska multiagencja i porównywarka OC/A
 ### Punkta
 
 Punkta (https://punkta.pl/) — polska porównywarka OC/AC należąca do Grupy CUK (PL). Kalkulator OC/AC (ten sam silnik co CUK): szybki start lub ręczny formularz pojazdu (VW Golf VIII 1.5 TSI 2021), zakres i informacje o ubezpieczeniu (krok 2) oraz dane właściciela (krok 3), gdzie flow zatrzymuje się na obowiązkowej bramce numeru PESEL wymaganej do weryfikacji zniżek w UFG przed odblokowaniem ofert. Desktop 7 kroków, mobile 7 — `images/punkta/{desktop,mobile}/`.
+
+### Wygodnie.pl
+
+Wygodnie.pl (https://wygodnie.pl/) — polska porównywarka ubezpieczeń (PL). Kalkulator OC+AC: strona główna i produktowa OC, szybkie rozpoznanie pojazdu po numerze rejestracyjnym (DW12345 → Volvo V90 D5 AWD 2016 ze słownika Info-Ekspert), informacje o użytkowaniu pojazdu oraz sekcja „Główny właściciel pojazdu”, gdzie flow zatrzymuje się na obowiązkowej bramce numeru PESEL wymaganej do weryfikacji UFG. Desktop 6 kroków, mobile 6 — `images/wygodnie/{desktop,mobile}/`.

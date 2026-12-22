@@ -20969,5 +20969,165 @@
     "description": "Blokada PESEL w kroku 3 „Właściciele” – Punkta wymaga podania numeru PESEL do weryfikacji zniżek w UFG przed odblokowaniem listy ofert (koniec flow).",
     "width": 1170,
     "height": 2532
+  },
+  {
+    "site": "wygodnie",
+    "device": "desktop",
+    "step": 1,
+    "tag": "home",
+    "tags": [
+      "home"
+    ],
+    "path": "images/wygodnie/desktop/01-landing.webp",
+    "description": "Strona główna Wygodnie.pl (PL) – porównywarka ubezpieczeń z kafelkami kategorii (szkolne, samochodu, domu, mieszkania) i banerem carVertical.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "wygodnie",
+    "device": "desktop",
+    "step": 2,
+    "tag": "home",
+    "tags": [
+      "home"
+    ],
+    "path": "images/wygodnie/desktop/02-oc-product-page.webp",
+    "description": "Strona produktu Ubezpieczenie OC 2026 – wybór ścieżki OC lub OC i AC z CTA „Oblicz składkę”.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "wygodnie",
+    "device": "desktop",
+    "step": 3,
+    "tag": "vehicle",
+    "tags": [
+      "vehicle"
+    ],
+    "path": "images/wygodnie/desktop/03-calculator-start.webp",
+    "description": "Kalkulator OC+AC – przełącznik OC / OC + AC, pole numeru rejestracyjnego oraz początek sekcji „Informacje o użytkowaniu pojazdu”.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "wygodnie",
+    "device": "desktop",
+    "step": 4,
+    "tag": "vehicle",
+    "tags": [
+      "vehicle"
+    ],
+    "path": "images/wygodnie/desktop/04-calculator-plate-found.webp",
+    "description": "Automatyczne rozpoznanie auta po numerze rejestracyjnym (DW12345 → Volvo V90 D5 AWD Inscription, 2016) z doborem wersji ze słownika Info-Ekspert.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "wygodnie",
+    "device": "desktop",
+    "step": 5,
+    "tag": "vehicle",
+    "tags": [
+      "vehicle",
+      "details"
+    ],
+    "path": "images/wygodnie/desktop/05-calculator-usage-filled.webp",
+    "description": "Informacje o użytkowaniu pojazdu – instalacja gazowa, użytkowanie za granicą, pierwsza rejestracja, parkowanie, przebieg (45 000 km), roczny przebieg (10 000 km) i rok zakupu.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "wygodnie",
+    "device": "desktop",
+    "step": 6,
+    "tag": "driver",
+    "tags": [
+      "driver",
+      "details"
+    ],
+    "path": "images/wygodnie/desktop/06-owner-pesel-required.webp",
+    "description": "Sekcja „Główny właściciel pojazdu” – obowiązkowa bramka PESEL (wymagany do sprawdzenia historii w UFG i wyliczenia daty urodzenia przed pokazaniem ofert; koniec flow).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "wygodnie",
+    "device": "mobile",
+    "step": 1,
+    "tag": "home",
+    "tags": [
+      "home"
+    ],
+    "path": "images/wygodnie/mobile/01-landing.webp",
+    "description": "Strona główna Wygodnie.pl (PL) – porównywarka ubezpieczeń z przyciskami „Oblicz składkę” dla ubezpieczenia szkolnego i samochodu.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "wygodnie",
+    "device": "mobile",
+    "step": 2,
+    "tag": "home",
+    "tags": [
+      "home"
+    ],
+    "path": "images/wygodnie/mobile/02-oc-product-page.webp",
+    "description": "Strona produktu Ubezpieczenie OC 2026 – wybór wariantu OC lub OC i AC z CTA „Oblicz składkę”.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "wygodnie",
+    "device": "mobile",
+    "step": 3,
+    "tag": "vehicle",
+    "tags": [
+      "vehicle"
+    ],
+    "path": "images/wygodnie/mobile/03-calculator-start.webp",
+    "description": "Kalkulator OC+AC 2026 – lista porównywanych TU (Balcia, BeeSafe, Benefia, Compensa, Generali, mtu24.pl, Ominimo, Trasti, Wiener).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "wygodnie",
+    "device": "mobile",
+    "step": 4,
+    "tag": "vehicle",
+    "tags": [
+      "vehicle"
+    ],
+    "path": "images/wygodnie/mobile/04-calculator-plate-found.webp",
+    "description": "Rozpoznanie pojazdu po numerze rejestracyjnym (DW12345 → Volvo V90 D5 AWD Inscription, 2016) z kartą parametrów Info-Ekspert.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "wygodnie",
+    "device": "mobile",
+    "step": 5,
+    "tag": "vehicle",
+    "tags": [
+      "vehicle",
+      "details"
+    ],
+    "path": "images/wygodnie/mobile/05-calculator-usage-filled.webp",
+    "description": "Informacje o użytkowaniu pojazdu – data pierwszej rejestracji, użytek prywatny, parkowanie na ulicy, przebieg (45 000 km), roczny przebieg (10 000 km) i rok zakupu.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "wygodnie",
+    "device": "mobile",
+    "step": 6,
+    "tag": "driver",
+    "tags": [
+      "driver",
+      "details"
+    ],
+    "path": "images/wygodnie/mobile/06-owner-pesel-required.webp",
+    "description": "Sekcja „Główny właściciel pojazdu” – kod pocztowy, stan cywilny, prawo jazdy oraz walidacja wynikająca z braku obowiązkowego numeru PESEL (bramka UFG; koniec flow).",
+    "width": 1170,
+    "height": 2532
   }
 ]
