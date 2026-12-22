@@ -19741,5 +19741,561 @@
     "description": "Płatność – „Your payment details” (karta przez Stripe, brak opłaty dzisiaj) i przycisk „Activate Cover”.",
     "width": 1170,
     "height": 2532
+  },
+  {
+    "site": "allianzdirect",
+    "device": "desktop",
+    "step": 1,
+    "tag": "home",
+    "tags": [
+      "home"
+    ],
+    "path": "images/allianzdirect/desktop/01-landing.webp",
+    "description": "Strona główna Allianz Direct (DE) – wybór kategorii ubezpieczeń (Kfz, Privathaftpflicht, Hausrat) i promocja świąteczna.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "allianzdirect",
+    "device": "desktop",
+    "step": 2,
+    "tag": "home",
+    "tags": [
+      "home"
+    ],
+    "path": "images/allianzdirect/desktop/02-kfz-product-page.webp",
+    "description": "Strona produktu Kfz-Versicherung – do 50% oszczędności, oceny Trustpilot (4.6), Stiftung Warentest i CTA „Meinen Beitrag berechnen”.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "allianzdirect",
+    "device": "desktop",
+    "step": 3,
+    "tag": "vehicle",
+    "tags": [
+      "vehicle"
+    ],
+    "path": "images/allianzdirect/desktop/03-quote-step1-vehicle-hsn-tsn.webp",
+    "description": "Kalkulator (krok 1: Daten eingeben) – wyszukiwanie pojazdu po kodach HSN/TSN z podglądem niemieckiego dowodu rejestracyjnego lub po marce i modelu.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "allianzdirect",
+    "device": "desktop",
+    "step": 4,
+    "tag": "vehicle",
+    "tags": [
+      "vehicle"
+    ],
+    "path": "images/allianzdirect/desktop/04-quote-step1-vehicle-model-list.webp",
+    "description": "Wybór pojazdu po marce i modelu – filtry (VW Golf VIII, benzyna, 130–139 KM, 2020–dzisiaj) i lista pasujących wersji silnikowych.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "allianzdirect",
+    "device": "desktop",
+    "step": 5,
+    "tag": "vehicle",
+    "tags": [
+      "vehicle"
+    ],
+    "path": "images/allianzdirect/desktop/05-quote-step1-vehicle-registration-details.webp",
+    "description": "Szczegóły rejestracji pojazdu – zmiana ubezpieczyciela, data startu ochrony (01.01.2027), pierwsza rejestracja, właściciel i data rejestracji na siebie.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "allianzdirect",
+    "device": "desktop",
+    "step": 6,
+    "tag": "driver",
+    "tags": [
+      "driver"
+    ],
+    "path": "images/allianzdirect/desktop/06-quote-step2-personal-info.webp",
+    "description": "Dane kierowcy („Das Auto haben wir – jetzt zu dir”) – kod pocztowy i miasto (10115 Berlin), data urodzenia i rok uzyskania prawa jazdy.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "allianzdirect",
+    "device": "desktop",
+    "step": 7,
+    "tag": "driver",
+    "tags": [
+      "driver"
+    ],
+    "path": "images/allianzdirect/desktop/07-quote-step3-sf-klasse.webp",
+    "description": "Historia ubezpieczenia (Schadenfreiheitsklasse) – szkody w ostatnich 3 latach, klasa SF (SF 3), dotychczasowy ubezpieczyciel i staż.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "allianzdirect",
+    "device": "desktop",
+    "step": 8,
+    "tag": "vehicle",
+    "tags": [
+      "vehicle",
+      "driver"
+    ],
+    "path": "images/allianzdirect/desktop/08-quote-step4-usage-financing.webp",
+    "description": "Użytkowanie i finansowanie auta – użytek prywatny, roczny przebieg (10 000 km), sposób zakupu (Barkauf) i dodatkowi kierowcy.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "allianzdirect",
+    "device": "desktop",
+    "step": 9,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/allianzdirect/desktop/09-offer-tariff-top.webp",
+    "description": "Oferta (krok 2: Angebot erhalten) – spersonalizowana wycena Kfz-Haftpflicht Direct (667,09 €/rok), wybór płatności rocznej i przełącznik różnic.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "allianzdirect",
+    "device": "desktop",
+    "step": 10,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/allianzdirect/desktop/10-offer-tariff-scrolled-total.webp",
+    "description": "Oferta – podsumowanie składki całkowitej (Gesamt-Beitrag 667,09 €/rok), 14-dniowe prawo odstąpienia oraz przyciski „Speichern” i „Weiter”.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "allianzdirect",
+    "device": "desktop",
+    "step": 11,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/allianzdirect/desktop/11-checkout-email-consent.webp",
+    "description": "Checkout (krok 3: Antrag stellen) – adres e-mail do konta, zgody na warunki ubezpieczenia, komunikację e-mail i opcjonalny marketing.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "allianzdirect",
+    "device": "desktop",
+    "step": 12,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/allianzdirect/desktop/12-checkout-name.webp",
+    "description": "Checkout – imię i nazwisko ubezpieczającego (Max Mustermann).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "allianzdirect",
+    "device": "desktop",
+    "step": 13,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/allianzdirect/desktop/13-checkout-address-phone.webp",
+    "description": "Checkout – adres zamieszkania w Berlinie (Gartenstr. 10, 10115 Berlin) oraz numer telefonu komórkowego.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "allianzdirect",
+    "device": "desktop",
+    "step": 14,
+    "tag": "checkout",
+    "tags": [
+      "checkout",
+      "vehicle"
+    ],
+    "path": "images/allianzdirect/desktop/14-checkout-vin.webp",
+    "description": "Checkout – pole numeru VIN (FIN) z podpowiedzią lokalizacji w dowodzie rejestracyjnym (Teil I, Feld E).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "allianzdirect",
+    "device": "desktop",
+    "step": 15,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/allianzdirect/desktop/15-checkout-previous-insurer.webp",
+    "description": "Checkout – dane dotychczasowej polisy (numer umowy, nazwa ubezpieczyciela, status wypowiedzenia z przypomnieniem).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "allianzdirect",
+    "device": "desktop",
+    "step": 16,
+    "tag": "checkout",
+    "tags": [
+      "checkout",
+      "vehicle"
+    ],
+    "path": "images/allianzdirect/desktop/16-checkout-plate-mileage.webp",
+    "description": "Checkout – ostatnie dane pojazdu: numer rejestracyjny (Kennzeichen) oraz aktualny przebieg.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "allianzdirect",
+    "device": "desktop",
+    "step": 17,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/allianzdirect/desktop/17-checkout-summary-top.webp",
+    "description": "Podsumowanie (krok 4: Abschließen) – „Check deine Angaben, Max!”: Trustpilot, Stiftung Warentest, parametry polisy (Kfz-Haftpflicht Direct, 667,09 €/rok, SF 3).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "allianzdirect",
+    "device": "desktop",
+    "step": 18,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/allianzdirect/desktop/18-checkout-summary-bottom.webp",
+    "description": "Podsumowanie – lista oświadczeń prawnych (warunki, prawo odstąpienia 14 dni, prawdziwość danych) i przycisk „Weiter zur Kasse”.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "allianzdirect",
+    "device": "desktop",
+    "step": 19,
+    "tag": "payment",
+    "tags": [
+      "payment",
+      "checkout"
+    ],
+    "path": "images/allianzdirect/desktop/19-checkout-payment-methods.webp",
+    "description": "Płatność („Fast geschafft!”) – składka 667,09 €/rok pobierana w dniu startu ochrony oraz wybór metody: SEPA Lastschrift, PayPal, Kreditkarte, Google Pay.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "allianzdirect",
+    "device": "desktop",
+    "step": 20,
+    "tag": "payment",
+    "tags": [
+      "payment",
+      "checkout"
+    ],
+    "path": "images/allianzdirect/desktop/20-checkout-sepa-iban-final.webp",
+    "description": "Płatność – rozwinięty formularz polecenia zapłaty SEPA Lastschrift (posiadacz rachunku, IBAN) i przycisk „Jetzt beitragspflichtig beantragen”.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "allianzdirect",
+    "device": "mobile",
+    "step": 1,
+    "tag": "home",
+    "tags": [
+      "home"
+    ],
+    "path": "images/allianzdirect/mobile/01-landing.webp",
+    "description": "Strona główna Allianz Direct (DE) – baner świąteczny i szybkie kafle kategorii (Kfz-Versicherung do 50% taniej, Privathaftpflicht).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "allianzdirect",
+    "device": "mobile",
+    "step": 2,
+    "tag": "home",
+    "tags": [
+      "home"
+    ],
+    "path": "images/allianzdirect/mobile/02-kfz-product-page.webp",
+    "description": "Strona produktu Kfz-Versicherung – do 50% oszczędności, CTA „Meinen Beitrag berechnen”, Trustpilot (4.6) i Stiftung Warentest.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "allianzdirect",
+    "device": "mobile",
+    "step": 3,
+    "tag": "vehicle",
+    "tags": [
+      "vehicle"
+    ],
+    "path": "images/allianzdirect/mobile/03-quote-vehicle-start.webp",
+    "description": "Kalkulator (krok 1: Daten eingeben) – wybór sposobu wyszukania auta (HSN/TSN ze wzorem dowodu rejestracyjnego lub marka/model).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "allianzdirect",
+    "device": "mobile",
+    "step": 4,
+    "tag": "vehicle",
+    "tags": [
+      "vehicle"
+    ],
+    "path": "images/allianzdirect/mobile/04-vehicle-selected.webp",
+    "description": "Wybór pojazdu – zastosowane filtry (VW Golf VIII, benzyna, 130–139 KM) i wybrany model VW Golf VIII 1.5 TSI.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "allianzdirect",
+    "device": "mobile",
+    "step": 5,
+    "tag": "driver",
+    "tags": [
+      "driver"
+    ],
+    "path": "images/allianzdirect/mobile/05-quote-personal-info-empty.webp",
+    "description": "Dane kierowcy („Das Auto haben wir – jetzt zu dir”) – pusty formularz: kod pocztowy, miasto, data urodzenia i rok uzyskania prawa jazdy.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "allianzdirect",
+    "device": "mobile",
+    "step": 6,
+    "tag": "driver",
+    "tags": [
+      "driver"
+    ],
+    "path": "images/allianzdirect/mobile/06-quote-personal-info-filled.webp",
+    "description": "Dane kierowcy – wypełnione dane (10115 Berlin, 15.05.1990, prawo jazdy od 2009).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "allianzdirect",
+    "device": "mobile",
+    "step": 7,
+    "tag": "driver",
+    "tags": [
+      "driver"
+    ],
+    "path": "images/allianzdirect/mobile/07-quote-sf-klasse.webp",
+    "description": "Historia ubezpieczenia (Schadenfreiheitsklasse) – szkody, klasa SF 5, brak Vollkasko i poprzedni ubezpieczyciel.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "allianzdirect",
+    "device": "mobile",
+    "step": 8,
+    "tag": "vehicle",
+    "tags": [
+      "vehicle",
+      "driver"
+    ],
+    "path": "images/allianzdirect/mobile/08-quote-usage-financing.webp",
+    "description": "Użytkowanie i finansowanie auta – użytek prywatny, przebieg 10 000 km/rok, zakup gotówkowy (Barkauf), brak innych kierowców.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "allianzdirect",
+    "device": "mobile",
+    "step": 9,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/allianzdirect/mobile/09-offer-top.webp",
+    "description": "Oferta (krok 2: Angebot erhalten) – wybór pakietu (Teilkasko und Kfz-Haftpflicht – polecany), płatność roczna, udział własny 150 € i przełącznik różnic.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "allianzdirect",
+    "device": "mobile",
+    "step": 10,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/allianzdirect/mobile/10-offer-tariffs-scrolled.webp",
+    "description": "Oferta – porównanie wariantów DIRECT (490,48 €/rok) i DIRECT Plus (515,17 €/rok, wybrany) z tabelą świadczeń.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "allianzdirect",
+    "device": "mobile",
+    "step": 11,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/allianzdirect/mobile/11-offer-total-weiter.webp",
+    "description": "Oferta – podsumowanie wybranej taryfy (Teilkasko + Haftpflicht Direct Plus, 515,17 €/rok), 14 dni na odstąpienie i przycisk „Weiter”.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "allianzdirect",
+    "device": "mobile",
+    "step": 12,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/allianzdirect/mobile/12-checkout-email-empty.webp",
+    "description": "Checkout (krok 3: Antrag stellen) – pusty formularz adresu e-mail i przełączniki zgód (dokumenty e-mailem, marketing).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "allianzdirect",
+    "device": "mobile",
+    "step": 13,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/allianzdirect/mobile/13-checkout-email-filled-consent.webp",
+    "description": "Checkout – wpisany adres e-mail i zaznaczona zgoda na wysyłkę dokumentów polisy e-mailem.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "allianzdirect",
+    "device": "mobile",
+    "step": 14,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/allianzdirect/mobile/14-checkout-name.webp",
+    "description": "Checkout – imię i nazwisko ubezpieczającego (Max Mustermann).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "allianzdirect",
+    "device": "mobile",
+    "step": 15,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/allianzdirect/mobile/15-checkout-address-phone.webp",
+    "description": "Checkout – adres zamieszkania w Berlinie (Gartenstr. 10, 10115 Berlin) i numer telefonu komórkowego.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "allianzdirect",
+    "device": "mobile",
+    "step": 16,
+    "tag": "checkout",
+    "tags": [
+      "checkout",
+      "vehicle"
+    ],
+    "path": "images/allianzdirect/mobile/16-checkout-vin.webp",
+    "description": "Checkout – wpisany numer VIN (FIN) z podpowiedzią lokalizacji w dowodzie rejestracyjnym.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "allianzdirect",
+    "device": "mobile",
+    "step": 17,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/allianzdirect/mobile/17-checkout-previous-insurer.webp",
+    "description": "Checkout – dane dotychczasowej polisy (numer umowy, AXA easy Versicherung AG, status wypowiedzenia z przypomnieniem).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "allianzdirect",
+    "device": "mobile",
+    "step": 18,
+    "tag": "checkout",
+    "tags": [
+      "checkout",
+      "vehicle"
+    ],
+    "path": "images/allianzdirect/mobile/18-checkout-plate-mileage.webp",
+    "description": "Checkout – numer rejestracyjny (B AB 1234) i aktualny przebieg pojazdu (20 000 km).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "allianzdirect",
+    "device": "mobile",
+    "step": 19,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/allianzdirect/mobile/19-checkout-summary-top.webp",
+    "description": "Podsumowanie (krok 4: Abschließen) – „Check deine Angaben, Max!”: Trustpilot, Stiftung Warentest, parametry polisy (515,17 €/rok, SF 5, start 01.01.2027).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "allianzdirect",
+    "device": "mobile",
+    "step": 20,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/allianzdirect/mobile/20-checkout-summary-bottom.webp",
+    "description": "Podsumowanie – oświadczenia prawne (14 dni na odstąpienie, prawdziwość danych) i przycisk „Weiter zur Kasse”.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "allianzdirect",
+    "device": "mobile",
+    "step": 21,
+    "tag": "payment",
+    "tags": [
+      "payment",
+      "checkout"
+    ],
+    "path": "images/allianzdirect/mobile/21-checkout-payment-methods.webp",
+    "description": "Płatność – wybór metody płatności: SEPA Lastschrift, PayPal, Kreditkarte, Apple Pay oraz Google Pay.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "allianzdirect",
+    "device": "mobile",
+    "step": 22,
+    "tag": "payment",
+    "tags": [
+      "payment",
+      "checkout"
+    ],
+    "path": "images/allianzdirect/mobile/22-checkout-sepa-iban-final.webp",
+    "description": "Płatność – rozwinięty formularz SEPA Lastschrift (posiadacz rachunku, IBAN) i przycisk „Jetzt beitragspflichtig beantragen”.",
+    "width": 1170,
+    "height": 2532
   }
 ]

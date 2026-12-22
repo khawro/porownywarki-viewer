@@ -38,6 +38,7 @@
     dalma: "Dalma",
     hippo: "Hippo",
     laka: "Laka",
+    allianzdirect: "Allianz Direct",
   };
 
   // Rynek przechwyconego flow (kraj strony/aplikacji). Każdy nowy site → dopisz tutaj.
@@ -80,6 +81,7 @@
     dalma: "DE",
     hippo: "US",
     laka: "GB",
+    allianzdirect: "DE",
   };
 
   // Strony ukryte w galerii (pliki i wpisy w images.json zostają). Aby przywrócić — usuń id z listy.
