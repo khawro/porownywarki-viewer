@@ -41,6 +41,7 @@
     allianzdirect: "Allianz Direct",
     inshared: "InShared",
     cuk: "CUK Ubezpieczenia",
+    punkta: "Punkta",
   };
 
   // Rynek przechwyconego flow (kraj strony/aplikacji). Każdy nowy site → dopisz tutaj.
@@ -86,6 +87,7 @@
     allianzdirect: "DE",
     inshared: "NL",
     cuk: "PL",
+    punkta: "PL",
   };
 
   // Strony ukryte w galerii (pliki i wpisy w images.json zostają). Aby przywrócić — usuń id z listy.

@@ -20782,5 +20782,192 @@
     "description": "Blokada PESEL w kroku 3 „Właściciele” – CUK wymaga podania numeru PESEL do weryfikacji zniżek w bazie UFG przed pokazaniem ofert (koniec flow).",
     "width": 1170,
     "height": 2532
+  },
+  {
+    "site": "punkta",
+    "device": "desktop",
+    "step": 1,
+    "tag": "home",
+    "tags": [
+      "home"
+    ],
+    "path": "images/punkta/desktop/01-landing.webp",
+    "description": "Strona główna Punkta (PL, Grupa CUK) – porównywarka OC/AC z szybkim formularzem numeru rejestracyjnego i daty urodzenia oraz CTA „Oblicz składkę OC/AC”.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "punkta",
+    "device": "desktop",
+    "step": 2,
+    "tag": "vehicle",
+    "tags": [
+      "vehicle"
+    ],
+    "path": "images/punkta/desktop/02-calculator-start.webp",
+    "description": "Kalkulator OC/AC – wejście po numerze rejestracyjnym i dacie urodzenia lub przycisk „Wypełnij formularz samodzielnie”.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "punkta",
+    "device": "desktop",
+    "step": 3,
+    "tag": "vehicle",
+    "tags": [
+      "vehicle"
+    ],
+    "path": "images/punkta/desktop/03-vehicle-form-filled-bottom.webp",
+    "description": "Dane pojazdu (krok 1) – wypełnione parametry auta (VW Golf VIII 1.5 TSI 130 KM, manualna skrzynia, 5 miejsc, numer rejestracyjny DW12345) i akceptacja regulaminu.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "punkta",
+    "device": "desktop",
+    "step": 4,
+    "tag": "vehicle",
+    "tags": [
+      "vehicle",
+      "details"
+    ],
+    "path": "images/punkta/desktop/04-insurance-info-top.webp",
+    "description": "Informacje o ubezpieczeniu (krok 2) – zakres (OC, NNW), data startu polisy, pierwsza rejestracja, przebieg i pytania o użytkowanie.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "punkta",
+    "device": "desktop",
+    "step": 5,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/punkta/desktop/05-insurance-info-bottom.webp",
+    "description": "Informacje o ubezpieczeniu – pole numeru telefonu, zgoda marketingowa, przycisk „Przejdź dalej” oraz sekcja FAQ.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "punkta",
+    "device": "desktop",
+    "step": 6,
+    "tag": "driver",
+    "tags": [
+      "driver"
+    ],
+    "path": "images/punkta/desktop/06-owner-data-pesel-field.webp",
+    "description": "Właściciele (krok 3) – formularz danych właściciela (imię, nazwisko, pole PESEL z wyjaśnieniem weryfikacji UFG, prawo jazdy, Wrocław 50-001, e-mail).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "punkta",
+    "device": "desktop",
+    "step": 7,
+    "tag": "driver",
+    "tags": [
+      "driver",
+      "details"
+    ],
+    "path": "images/punkta/desktop/07-pesel-required-validation.webp",
+    "description": "Blokada PESEL w kroku 3 „Właściciele” – Punkta wymaga podania numeru PESEL do weryfikacji zniżek w bazie UFG przed odblokowaniem listy ofert (koniec flow).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "punkta",
+    "device": "mobile",
+    "step": 1,
+    "tag": "home",
+    "tags": [
+      "home"
+    ],
+    "path": "images/punkta/mobile/01-landing.webp",
+    "description": "Strona główna Punkta (PL, Grupa CUK) – szybki formularz OC/AC z numerem rejestracyjnym, datą urodzenia i CTA „Oblicz składkę OC/AC”.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "punkta",
+    "device": "mobile",
+    "step": 2,
+    "tag": "vehicle",
+    "tags": [
+      "vehicle"
+    ],
+    "path": "images/punkta/mobile/02-calculator-start.webp",
+    "description": "Kalkulator OC/AC – wejście po numerze rejestracyjnym i dacie urodzenia z akceptacją regulaminu.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "punkta",
+    "device": "mobile",
+    "step": 3,
+    "tag": "vehicle",
+    "tags": [
+      "vehicle"
+    ],
+    "path": "images/punkta/mobile/03-vehicle-form-filled.webp",
+    "description": "Dane pojazdu (krok 1) – wpisany numer rejestracyjny (DW12345) z podpowiedzią o 9 ubezpieczycielach i przyciskiem „Przejdź dalej”.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "punkta",
+    "device": "mobile",
+    "step": 4,
+    "tag": "vehicle",
+    "tags": [
+      "vehicle",
+      "details"
+    ],
+    "path": "images/punkta/mobile/04-insurance-info-top.webp",
+    "description": "Informacje o ubezpieczeniu (krok 2) – wybór zakresu (OC, NNW), data startu polisy i data pierwszej rejestracji.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "punkta",
+    "device": "mobile",
+    "step": 5,
+    "tag": "details",
+    "tags": [
+      "details",
+      "vehicle"
+    ],
+    "path": "images/punkta/mobile/05-insurance-info-filled.webp",
+    "description": "Informacje o ubezpieczeniu – uzupełnione daty, rok nabycia (2021), przebieg (10 tys. km) i pytania o użytkowanie za granicą, sprowadzenie i leasing.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "punkta",
+    "device": "mobile",
+    "step": 6,
+    "tag": "driver",
+    "tags": [
+      "driver"
+    ],
+    "path": "images/punkta/mobile/06-owner-data-pesel-field.webp",
+    "description": "Właściciele (krok 3) – formularz danych właściciela (nazwisko, pole PESEL z wyjaśnieniem UFG, prawo jazdy od 2009, 50-001 Wrocław).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "punkta",
+    "device": "mobile",
+    "step": 7,
+    "tag": "driver",
+    "tags": [
+      "driver",
+      "details"
+    ],
+    "path": "images/punkta/mobile/07-pesel-required-validation.webp",
+    "description": "Blokada PESEL w kroku 3 „Właściciele” – Punkta wymaga podania numeru PESEL do weryfikacji zniżek w UFG przed odblokowaniem listy ofert (koniec flow).",
+    "width": 1170,
+    "height": 2532
   }
 ]
