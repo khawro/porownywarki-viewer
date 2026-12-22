@@ -2,7 +2,7 @@
 
 Statyczna web-aplikacja (styl Mobbin) do podglądu screenshotów flow OC:
 
-- **Rankomat**, **Kiosk Polis**, **Insurify**, **NerdWallet**, **Lemonade**, **Mubi**, **GoCompare**, **The Zebra**, **Beesafe**, **Link4**, **Policygenius**, **Marshmallow**, **Getsafe**, **Feather**, **Compare the Market**, **Confused.com**, **Root Insurance**, **Progressive**, **Hedvig**, **Trasti**, **Warta**, **Ominimo**, **Pevno**, **Redclick**, **Klik.cz**, **Rixo.cz**, **Lovys**, **Pillow.cz**, **Jerry**, **Hugo**, **Cleverea**, **CHECK24**, **Poliseo**, **ManyPets**
+- **Rankomat**, **Kiosk Polis**, **Insurify**, **NerdWallet**, **Lemonade**, **Mubi**, **GoCompare**, **The Zebra**, **Beesafe**, **Link4**, **Policygenius**, **Marshmallow**, **Getsafe**, **Feather**, **Compare the Market**, **Confused.com**, **Root Insurance**, **Progressive**, **Hedvig**, **Trasti**, **Warta**, **Ominimo**, **Pevno**, **Redclick**, **Klik.cz**, **Rixo.cz**, **Lovys**, **Pillow.cz**, **Jerry**, **Hugo**, **Cleverea**, **CHECK24**, **Poliseo**, **ManyPets**, **Dalma**
 - przy nazwie strony flaga kraju rynku (🇵🇱 Polska, 🇺🇸 USA, 🇬🇧 UK, 🇩🇪 Niemcy, 🇸🇪 Szwecja, 🇨🇿 Czechy, 🇫🇷 Francja) — na kartach, w nagłówku flow, w chipach i w panelu bocznym
 - osobno **Desktop** i **Mobile**; w trybie Mobile nie ma stron bez ekranów mobile (i odwrotnie) — liczone z `images.json`
 - we flow: poprzedni / następny ekran (przyciski ‹ ›, strzałki ← →, swipe) z licznikiem „N / total”; klik w ekran otwiera powiększony podgląd (Esc zamyka)
@@ -200,3 +200,7 @@ Poliseo (https://poliseo.pl/) — polska porównywarka (PL). Kalkulator OC/AC: n
 ### ManyPets
 
 ManyPets (https://manypets.com/uk/) — brytyjski insurtech ubezpieczeń dla zwierząt (UK). Pełny flow wyceny i checkoutu dla psa (Labrador, 3 lata): dane zwierzaka i właściciela, 3 plany lifetime (Essential / Standard / Complete Care) z tabelą porównawczą, konfiguracja udziału własnego (excess i co-payment), dodatki opcjonalne (24/7 vet advice, 20% MoneyBack), modal upsellu, podsumowanie planu, oświadczenia i założenia polisowe, formularz checkoutu oraz ekran płatności Direct Debit (GoCardless). Desktop 26 kroków, mobile 21 — `images/manypets/{desktop,mobile}/`.
+
+### Dalma
+
+Dalma (https://www.dalma.co/en-de) — ubezpieczenie dla zwierząt na rynek niemiecki (DE, interfejs EN). Pełny flow wyceny i checkoutu dla psa (Labrador Retriever, ur. maj 2023): wybór typu polisy (Health vs Liability), dane zwierzaka, ekran „tribe” (zniżka 15% na kolejne zwierzęta), 4 pakiety (Surgery / Comfort / Premium / Ultimate) z wyborem poziomu zwrotu (80%), dodatek OC psa, historia medyczna, data startu, formularz danych właściciela, koszyk z kodem promocyjnym i zgodami IPID oraz ekran płatności kartą lub SEPA Debit (Stripe). Desktop 21 kroków, mobile 20 — `images/dalma/{desktop,mobile}/`.

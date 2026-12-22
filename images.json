@@ -18239,5 +18239,540 @@
     "description": "Płatność – wybór między kartą a Direct Debit (GoCardless) z gwarancją Direct Debit Guarantee.",
     "width": 1170,
     "height": 2532
+  },
+  {
+    "site": "dalma",
+    "device": "desktop",
+    "step": 1,
+    "tag": "home",
+    "tags": [
+      "home"
+    ],
+    "path": "images/dalma/desktop/01-landing.webp",
+    "description": "Strona główna Dalma (DE/EN) – ubezpieczenie dla psów i kotów, pole imienia zwierzaka, oceny Trustpilot (4.5/5) i lista pokrywanych zabiegów.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "dalma",
+    "device": "desktop",
+    "step": 2,
+    "tag": "home",
+    "tags": [
+      "home"
+    ],
+    "path": "images/dalma/desktop/02-insurance-type.webp",
+    "description": "Wybór rodzaju ubezpieczenia – Health insurance (od 7,19 €/mies.) vs Dog Liability Insurance (od 4,99 €/mies.).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "dalma",
+    "device": "desktop",
+    "step": 3,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/dalma/desktop/03-pet-species.webp",
+    "description": "Kalkulator (krok 1: Pet) – wybór gatunku dla Maxa (Dog / Cat).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "dalma",
+    "device": "desktop",
+    "step": 4,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/dalma/desktop/04-pet-dog-male.webp",
+    "description": "Dane zwierzaka – wybrany pies (Dog) i wybór płci (A male / A female).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "dalma",
+    "device": "desktop",
+    "step": 5,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/dalma/desktop/05-breed.webp",
+    "description": "Dane zwierzaka – wybór rasy psa (Labrador Retriever) oraz opcja mieszańca („It's a crossbreed”).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "dalma",
+    "device": "desktop",
+    "step": 6,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/dalma/desktop/06-birthdate.webp",
+    "description": "Dane zwierzaka – wybór miesiąca i roku urodzenia Maxa (maj 2023).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "dalma",
+    "device": "desktop",
+    "step": 7,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/dalma/desktop/07-tribe.webp",
+    "description": "Ekran „Here is your tribe!” – podsumowanie zwierzaka (Max, 3 lata i 7 miesięcy) i opcja dodania kolejnego ze zniżką 15%.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "dalma",
+    "device": "desktop",
+    "step": 8,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/dalma/desktop/08-attribution.webp",
+    "description": "Pytanie „How did you hear about Dalma?” – wybór źródła pozyskania (Recommendation, Internet, AI, Social media i inne).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "dalma",
+    "device": "desktop",
+    "step": 9,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/dalma/desktop/09-packages-top.webp",
+    "description": "Oferty (krok 2: Coverage) – 4 pakiety: Surgery (15,59 €/mies.), Comfort (37,39 €/mies., polecany), Premium (47,86 €/mies.) i Ultimate (61,85 €/mies.) oraz wybór poziomu zwrotu (80%).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "dalma",
+    "device": "desktop",
+    "step": 10,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/dalma/desktop/10-packages-transparency.webp",
+    "description": "Oferty – sekcja „We're fully transparent” (wyłączenia, okresy karencji, zasady zmian ceny) oraz baner darmowego lokalizatora Tractive.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "dalma",
+    "device": "desktop",
+    "step": 11,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/dalma/desktop/11-liability-addon.webp",
+    "description": "Dodatek OC psa („Add liability coverage for Max”) – Liability basic od 5,57 €/mies. (limit 10 mln €, udział własny 0 €) lub pominięcie.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "dalma",
+    "device": "desktop",
+    "step": 12,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/dalma/desktop/12-medical-history.webp",
+    "description": "Pytanie o stan zdrowia Maxa („How is Max doing?”) – zdrowy, schorzenie wrodzone/genetyczne lub niedawne leczenie.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "dalma",
+    "device": "desktop",
+    "step": 13,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/dalma/desktop/13-tribe-quote-start-date.webp",
+    "description": "Podsumowanie „Here is your tribe!” z ceną (37,39 €/mies.) oraz wyborem daty startu polisy (możliwość odroczenia do 3 miesięcy).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "dalma",
+    "device": "desktop",
+    "step": 14,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/dalma/desktop/14-owner-info-empty.webp",
+    "description": "Dane właściciela (krok 3: Details) – pusty formularz „Tell us more about you” (imię, nazwisko, adres w Niemczech, e-mail, zgoda na regulamin).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "dalma",
+    "device": "desktop",
+    "step": 15,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/dalma/desktop/15-owner-info-filled.webp",
+    "description": "Dane właściciela – wypełniony formularz „Tell us more about you” (Alex Weber, Berlin, e-mail i zaznaczona zgoda).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "dalma",
+    "device": "desktop",
+    "step": 16,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/dalma/desktop/16-owner-birthdate-empty.webp",
+    "description": "Dane właściciela – pusty krok „When were you born?” (data i miejsce urodzenia).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "dalma",
+    "device": "desktop",
+    "step": 17,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/dalma/desktop/17-owner-birthdate-filled.webp",
+    "description": "Dane właściciela – wypełniona data (15 maja 1990) i miejsce urodzenia (Berlin).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "dalma",
+    "device": "desktop",
+    "step": 18,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/dalma/desktop/18-cart-recap-top.webp",
+    "description": "Koszyk (krok 4: Confirmation) – „Here is your cart!” z podsumowaniem pakietu Maxa (37,39 €/mies., 80% zwrotu, operacje bez limitu, 1 500 € leczenie).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "dalma",
+    "device": "desktop",
+    "step": 19,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/dalma/desktop/19-cart-recap-bottom.webp",
+    "description": "Koszyk – pole kodu promocyjnego, zgody (IPID, Stripe Privacy Policy), promocja aplikacji Dalma i darmowego lokalizatora Tractive.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "dalma",
+    "device": "desktop",
+    "step": 20,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/dalma/desktop/20-cart-consents-checked.webp",
+    "description": "Koszyk – zaznaczone wszystkie wymagane zgody i aktywny przycisk „Go to payment · 37,39 € / month”.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "dalma",
+    "device": "desktop",
+    "step": 21,
+    "tag": "payment",
+    "tags": [
+      "payment",
+      "checkout"
+    ],
+    "path": "images/dalma/desktop/21-payment-card-sepa.webp",
+    "description": "Płatność – „Enter your payment details” (37,39 €/mies., do zapłaty dziś 37,39 €) z wyborem karty płatniczej lub SEPA Debit (Stripe).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "dalma",
+    "device": "mobile",
+    "step": 1,
+    "tag": "home",
+    "tags": [
+      "home"
+    ],
+    "path": "images/dalma/mobile/01-landing.webp",
+    "description": "Strona główna Dalma (DE/EN) – baner darmowego lokalizatora Tractive, pole imienia zwierzaka, Trustpilot (4.5/5) i CTA „Get a quote in 1 min”.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "dalma",
+    "device": "mobile",
+    "step": 2,
+    "tag": "home",
+    "tags": [
+      "home"
+    ],
+    "path": "images/dalma/mobile/02-insurance-type.webp",
+    "description": "Wybór rodzaju ubezpieczenia – karta Health insurance (od 7,19 €/mies.) z zakresem i przyciskiem „Get a quote”.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "dalma",
+    "device": "mobile",
+    "step": 3,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/dalma/mobile/03-pet-species.webp",
+    "description": "Kalkulator (krok 1: Pet) – wybór gatunku dla Maxa (Dog / Cat).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "dalma",
+    "device": "mobile",
+    "step": 4,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/dalma/mobile/04-pet-gender.webp",
+    "description": "Dane zwierzaka – wybrany pies (Dog) i wybór płci (A male / A female).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "dalma",
+    "device": "mobile",
+    "step": 5,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/dalma/mobile/05-pet-breed.webp",
+    "description": "Dane zwierzaka – wybór rasy (Labrador Retriever) oraz opcja mieszańca („It's a crossbreed”).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "dalma",
+    "device": "mobile",
+    "step": 6,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/dalma/mobile/06-pet-birthdate.webp",
+    "description": "Dane zwierzaka – wybór miesiąca i roku urodzenia Maxa (maj 2023).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "dalma",
+    "device": "mobile",
+    "step": 7,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/dalma/mobile/07-tribe.webp",
+    "description": "Ekran „Here is your tribe!” – podsumowanie zwierzaka (Max, 3 lata i 7 miesięcy) i zniżka 15% na kolejne zwierzęta.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "dalma",
+    "device": "mobile",
+    "step": 8,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/dalma/mobile/08-attribution.webp",
+    "description": "Pytanie „How did you hear about Dalma?” – wybór źródła pozyskania.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "dalma",
+    "device": "mobile",
+    "step": 9,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/dalma/mobile/09-packages-top.webp",
+    "description": "Oferty (krok 2: Coverage) – karuzela 4 pakietów z wyróżnionym Comfort (37,39 €/mies., 80% zwrotu, operacje bez limitu, 1 500 € leczenie, 24/7 telemedycyna).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "dalma",
+    "device": "mobile",
+    "step": 10,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/dalma/mobile/10-packages-transparency.webp",
+    "description": "Oferty – wybór poziomu zwrotu (Reimbursement rate 80%) oraz sekcja „We're fully transparent” z wyłączeniami.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "dalma",
+    "device": "mobile",
+    "step": 11,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/dalma/mobile/11-liability-addon.webp",
+    "description": "Dodatek OC psa („Add liability coverage for Max”) – Liability basic od 5,57 €/mies. (limit 10 mln €, 0 € udziału własnego) lub pominięcie.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "dalma",
+    "device": "mobile",
+    "step": 12,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/dalma/mobile/12-medical-history.webp",
+    "description": "Pytanie o stan zdrowia Maxa („How is Max doing?”) – zdrowy, schorzenie wrodzone/genetyczne lub niedawne leczenie.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "dalma",
+    "device": "mobile",
+    "step": 13,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/dalma/mobile/13-tribe-start-date.webp",
+    "description": "Podsumowanie „Here is your tribe!” z ceną (37,39 €/mies.) i wyborem daty startu polisy (22/12/2026, możliwość odroczenia do 3 mies.).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "dalma",
+    "device": "mobile",
+    "step": 14,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/dalma/mobile/14-owner-info-empty.webp",
+    "description": "Dane właściciela (krok 3: Details) – pusty formularz „Tell us more about you” (imię, nazwisko, adres, e-mail, zgoda na regulamin).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "dalma",
+    "device": "mobile",
+    "step": 15,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/dalma/mobile/15-owner-info-filled.webp",
+    "description": "Dane właściciela – wypełniony formularz „Tell us more about you” (Alex Weber, Berlin, e-mail i zaznaczona zgoda).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "dalma",
+    "device": "mobile",
+    "step": 16,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/dalma/mobile/16-owner-birthdate-empty.webp",
+    "description": "Dane właściciela – pusty krok „When were you born?” (data i miejsce urodzenia).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "dalma",
+    "device": "mobile",
+    "step": 17,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/dalma/mobile/17-owner-birthdate-filled.webp",
+    "description": "Dane właściciela – wypełniona data (15 maja 1990) i miejsce urodzenia (Berlin).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "dalma",
+    "device": "mobile",
+    "step": 18,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/dalma/mobile/18-cart-recap-top.webp",
+    "description": "Koszyk (krok 4: Confirmation) – „Here is your cart!” z podsumowaniem pakietu Maxa (37,39 €/mies., start 22.12.2026, limity i przycisk „Modify package”).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "dalma",
+    "device": "mobile",
+    "step": 19,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/dalma/mobile/19-cart-recap-consents.webp",
+    "description": "Koszyk – pole kodu promocyjnego, zaznaczone zgody (IPID, Stripe Privacy Policy), promocja aplikacji Dalma i aktywny przycisk „Go to payment · 37,39 € / month”.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "dalma",
+    "device": "mobile",
+    "step": 20,
+    "tag": "payment",
+    "tags": [
+      "payment",
+      "checkout"
+    ],
+    "path": "images/dalma/mobile/20-payment-card-sepa.webp",
+    "description": "Płatność – „Enter your payment details” (37,39 €/mies., do zapłaty dziś 37,39 €) z wyborem karty płatniczej lub SEPA Debit (Stripe).",
+    "width": 1170,
+    "height": 2532
   }
 ]

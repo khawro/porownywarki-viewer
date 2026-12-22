@@ -35,6 +35,7 @@
     check24: "CHECK24",
     poliseo: "Poliseo",
     manypets: "ManyPets",
+    dalma: "Dalma",
   };
 
   // Rynek przechwyconego flow (kraj strony/aplikacji). Każdy nowy site → dopisz tutaj.
@@ -74,6 +75,7 @@
     check24: "DE",
     poliseo: "PL",
     manypets: "GB",
+    dalma: "DE",
   };
 
   // Strony ukryte w galerii (pliki i wpisy w images.json zostają). Aby przywrócić — usuń id z listy.
