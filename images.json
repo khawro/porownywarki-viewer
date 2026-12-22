@@ -17626,5 +17626,618 @@
     "description": "Szczegóły oferty TUZ – zakres OC i NNW.",
     "width": 1170,
     "height": 2532
+  },
+  {
+    "site": "manypets",
+    "device": "desktop",
+    "step": 1,
+    "tag": "home",
+    "tags": [
+      "home"
+    ],
+    "path": "images/manypets/desktop/01-landing.webp",
+    "description": "Strona główna ManyPets UK – ubezpieczenie dla psów i kotów, oceny Trustpilot i CTA „Quick quote”.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "manypets",
+    "device": "desktop",
+    "step": 2,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/manypets/desktop/02-pet-name.webp",
+    "description": "Kalkulator (krok 1: Pet details) – pytanie o imię zwierzaka.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "manypets",
+    "device": "desktop",
+    "step": 3,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/manypets/desktop/03-pet-type.webp",
+    "description": "Dane zwierzaka – wpisane imię (Max) i wybór gatunku: pies lub kot.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "manypets",
+    "device": "desktop",
+    "step": 4,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/manypets/desktop/04-gender-breedtype.webp",
+    "description": "Dane zwierzaka – wybór płci (Male/Female) oraz typu rasy (Pedigree, Cross, Mixed).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "manypets",
+    "device": "desktop",
+    "step": 5,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/manypets/desktop/05-breed-search.webp",
+    "description": "Dane zwierzaka – wyszukiwarka rasy psa (pierwsze trzy litery).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "manypets",
+    "device": "desktop",
+    "step": 6,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/manypets/desktop/06-breed-price.webp",
+    "description": "Dane zwierzaka – wybrana rasa (Labrador) i pytanie o cenę zakupu lub adopcji.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "manypets",
+    "device": "desktop",
+    "step": 7,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/manypets/desktop/07-age-next.webp",
+    "description": "Dane zwierzaka – wpisana cena (£500) i wybór wieku w latach oraz miesiącach.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "manypets",
+    "device": "desktop",
+    "step": 8,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/manypets/desktop/08-neutered-next.webp",
+    "description": "Dane zwierzaka – pytanie o sterylizację lub kastrację.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "manypets",
+    "device": "desktop",
+    "step": 9,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/manypets/desktop/09-preexisting-next.webp",
+    "description": "Dane zwierzaka – pytanie o wcześniejsze choroby (pre-existing conditions).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "manypets",
+    "device": "desktop",
+    "step": 10,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/manypets/desktop/10-cover-type-next.webp",
+    "description": "Dane zwierzaka – wybór oczekiwanego zakresu ochrony (Simple, Balanced lub Comprehensive).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "manypets",
+    "device": "desktop",
+    "step": 11,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/manypets/desktop/11-start-date.webp",
+    "description": "Dane właściciela – wybór daty startu polisy (Today, Tomorrow lub inna data).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "manypets",
+    "device": "desktop",
+    "step": 12,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/manypets/desktop/12-address-filled.webp",
+    "description": "Dane właściciela – formularz adresu zamieszkania w UK.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "manypets",
+    "device": "desktop",
+    "step": 13,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/manypets/desktop/13-dob-next.webp",
+    "description": "Dane właściciela – wypełniony adres (SW1A 1AA) i pole daty urodzenia.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "manypets",
+    "device": "desktop",
+    "step": 14,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/manypets/desktop/14-email-next.webp",
+    "description": "Dane właściciela – wypełniona data urodzenia i adres e-mail do zapisania wyceny.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "manypets",
+    "device": "desktop",
+    "step": 15,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/manypets/desktop/15-plans-top.webp",
+    "description": "Oferty (krok 2: Quote) – 3 plany lifetime: Essential Care (£28.54/mies.), Standard Care (£49.45/mies.) i Complete Care (£62.91/mies.) z wyborem limitu rocznego.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "manypets",
+    "device": "desktop",
+    "step": 16,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/manypets/desktop/16-plans-comparison.webp",
+    "description": "Oferty – tabela porównawcza zakresu wszystkich trzech planów (24/7 vet advice, MRI/CT, leczenie dentystyczne, behawioralne i pre-existing).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "manypets",
+    "device": "desktop",
+    "step": 17,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/manypets/desktop/17-excess-copayment.webp",
+    "description": "Konfiguracja planu Complete Care (£15,000 limitu) – suwak rocznego udziału własnego (excess £160) oraz co-payment (0% / 10% / 20%).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "manypets",
+    "device": "desktop",
+    "step": 18,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/manypets/desktop/18-optional-extras.webp",
+    "description": "Dodatki opcjonalne – darmowe konsultacje weterynaryjne online 24/7 (w cenie) oraz opcja 20% MoneyBack.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "manypets",
+    "device": "desktop",
+    "step": 19,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/manypets/desktop/19-upsell-modal.webp",
+    "description": "Modal upsell – propozycja podniesienia rocznego limitu leczenia z £15,000 do £20,000.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "manypets",
+    "device": "desktop",
+    "step": 20,
+    "tag": "loading",
+    "tags": [
+      "loading"
+    ],
+    "path": "images/manypets/desktop/20-saving-plan.webp",
+    "description": "Ekran ładowania „Saving your plan” przed przejściem do podsumowania.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "manypets",
+    "device": "desktop",
+    "step": 21,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/manypets/desktop/21-review-benefits.webp",
+    "description": "Podsumowanie (krok 3: Review) – sekcja „Why choose ManyPets?” z kluczowymi korzyściami (97% wypłaconych roszczeń, 24/7 wideo-weterynarz, jeden excess rocznie).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "manypets",
+    "device": "desktop",
+    "step": 22,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/manypets/desktop/22-review-summary.webp",
+    "description": "Podsumowanie planu – opcja dodania kolejnego zwierzaka (do 15% zniżki), kwota miesięczna (£62.91/mies.) i roczna (£754.96/rok) oraz opinie Trustpilot.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "manypets",
+    "device": "desktop",
+    "step": 23,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/manypets/desktop/23-declarations.webp",
+    "description": "Ważne informacje – lista oświadczeń polisowych (Policy declarations).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "manypets",
+    "device": "desktop",
+    "step": 24,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/manypets/desktop/24-assumptions-cta.webp",
+    "description": "Oświadczenia i założenia (assumptions) – zgody przed zakupem oraz przycisk „Continue to Checkout”.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "manypets",
+    "device": "desktop",
+    "step": 25,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/manypets/desktop/25-checkout-about-you.webp",
+    "description": "Checkout (krok 4) – formularz danych właściciela („About you”: imię, nazwisko, telefon, e-mail, zgoda marketingowa).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "manypets",
+    "device": "desktop",
+    "step": 26,
+    "tag": "payment",
+    "tags": [
+      "payment",
+      "checkout"
+    ],
+    "path": "images/manypets/desktop/26-checkout-payment-direct-debit.webp",
+    "description": "Płatność – harmonogram płatności miesięcznych, wybór dnia obciążenia, pierwsza wpłata £62.95 i przycisk „Set up Direct Debit”.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "manypets",
+    "device": "mobile",
+    "step": 1,
+    "tag": "home",
+    "tags": [
+      "home"
+    ],
+    "path": "images/manypets/mobile/01-landing.webp",
+    "description": "Strona główna ManyPets UK – baner zniżki multi-pet (do 15%), Trustpilot i przycisk „Quick quote”.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "manypets",
+    "device": "mobile",
+    "step": 2,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/manypets/mobile/02-pet-name-species.webp",
+    "description": "Kalkulator (krok 1: Pet details) – imię zwierzaka (Max), gatunek (Dog) i wybór płci.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "manypets",
+    "device": "mobile",
+    "step": 3,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/manypets/mobile/03-breed-price.webp",
+    "description": "Dane zwierzaka – wybór rasy (Labrador), cena zakupu (£500) i początek sekcji wieku.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "manypets",
+    "device": "mobile",
+    "step": 4,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/manypets/mobile/04-age-neutered.webp",
+    "description": "Dane zwierzaka – wiek (3 lata 0 miesięcy), kastracja (Yes) i pytanie o choroby przewlekłe.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "manypets",
+    "device": "mobile",
+    "step": 5,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/manypets/mobile/05-preexisting-cover-type.webp",
+    "description": "Dane zwierzaka – brak chorób przewlekłych, wybór pełnego zakresu ochrony i przycisk dodania kolejnego zwierzaka.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "manypets",
+    "device": "mobile",
+    "step": 6,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/manypets/mobile/06-cover-start-date.webp",
+    "description": "Dane właściciela – wybór daty startu polisy (Tomorrow) i początek formularza adresu.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "manypets",
+    "device": "mobile",
+    "step": 7,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/manypets/mobile/07-address-dob.webp",
+    "description": "Dane właściciela – wypełniony adres w Londynie (SW1A 1AA), data urodzenia i pole e-mail.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "manypets",
+    "device": "mobile",
+    "step": 8,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/manypets/mobile/08-email.webp",
+    "description": "Dane właściciela – uzupełniony adres e-mail do zapisania wyceny.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "manypets",
+    "device": "mobile",
+    "step": 9,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/manypets/mobile/09-review-details.webp",
+    "description": "Ekran „Review your details” – podsumowanie danych psa (Max, Labrador, 3 lata, £500) przed kalkulacją.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "manypets",
+    "device": "mobile",
+    "step": 10,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/manypets/mobile/10-plans-top.webp",
+    "description": "Oferty (krok 2: Quote) – 3 plany lifetime: Essential Care (£28.54/mies.), Standard Care (£49.45/mies.) i wybrany Complete Care (£62.91/mies., limit £15,000).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "manypets",
+    "device": "mobile",
+    "step": 11,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/manypets/mobile/11-plans-comparison.webp",
+    "description": "Oferty – tabela porównawcza zakresu wszystkich trzech planów.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "manypets",
+    "device": "mobile",
+    "step": 12,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/manypets/mobile/12-excess-copayment.webp",
+    "description": "Konfiguracja planu – suwak rocznego udziału własnego (excess £160) oraz co-payment (0% / 10% / 20%).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "manypets",
+    "device": "mobile",
+    "step": 13,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/manypets/mobile/13-optional-extras.webp",
+    "description": "Dodatki opcjonalne – darmowe porady weterynaryjne online 24/7 oraz opcja 20% MoneyBack (+£8.21/mies.).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "manypets",
+    "device": "mobile",
+    "step": 14,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/manypets/mobile/14-upsell-modal.webp",
+    "description": "Modal upsell – propozycja podniesienia limitu z £15,000 do £20,000 za £72.00/mies. lub kontynuacja bez zmian.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "manypets",
+    "device": "mobile",
+    "step": 15,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/manypets/mobile/15-review-benefits.webp",
+    "description": "Podsumowanie (krok 3: Review) – sekcja „Why choose ManyPets?” z głównymi zaletami polisy.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "manypets",
+    "device": "mobile",
+    "step": 16,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/manypets/mobile/16-review-summary.webp",
+    "description": "Podsumowanie wybranego planu – karta Complete Care 15k (£62.91/mies.), dane zwierzaka, limit i excess.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "manypets",
+    "device": "mobile",
+    "step": 17,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/manypets/mobile/17-review-totals.webp",
+    "description": "Podsumowanie – data startu, adres, opcja „Add another pet” oraz kwota miesięczna (£62.91/mies.) i roczna (£754.96/rok).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "manypets",
+    "device": "mobile",
+    "step": 18,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/manypets/mobile/18-declarations-policy.webp",
+    "description": "Oświadczenia polisowe – zaznaczona akceptacja Policy declarations i lista założeń o właścicielu i zwierzaku.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "manypets",
+    "device": "mobile",
+    "step": 19,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/manypets/mobile/19-declarations-all-agreed.webp",
+    "description": "Zaznaczone wszystkie wymagane zgody i aktywny przycisk „Continue to Checkout”.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "manypets",
+    "device": "mobile",
+    "step": 20,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/manypets/mobile/20-checkout-about-you.webp",
+    "description": "Checkout (krok 4) – wypełniony formularz danych właściciela („About you”: imię, nazwisko, telefon, e-mail).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "manypets",
+    "device": "mobile",
+    "step": 21,
+    "tag": "payment",
+    "tags": [
+      "payment",
+      "checkout"
+    ],
+    "path": "images/manypets/mobile/21-checkout-payment-direct-debit.webp",
+    "description": "Płatność – wybór między kartą a Direct Debit (GoCardless) z gwarancją Direct Debit Guarantee.",
+    "width": 1170,
+    "height": 2532
   }
 ]

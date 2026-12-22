@@ -2,7 +2,7 @@
 
 Statyczna web-aplikacja (styl Mobbin) do podglądu screenshotów flow OC:
 
-- **Rankomat**, **Kiosk Polis**, **Insurify**, **NerdWallet**, **Lemonade**, **Mubi**, **GoCompare**, **The Zebra**, **Beesafe**, **Link4**, **Policygenius**, **Marshmallow**, **Getsafe**, **Feather**, **Compare the Market**, **Confused.com**, **Root Insurance**, **Progressive**, **Hedvig**, **Trasti**, **Warta**, **Ominimo**, **Pevno**, **Redclick**, **Klik.cz**, **Rixo.cz**, **Lovys**, **Pillow.cz**, **Jerry**, **Hugo**, **Cleverea**, **CHECK24**, **Poliseo**
+- **Rankomat**, **Kiosk Polis**, **Insurify**, **NerdWallet**, **Lemonade**, **Mubi**, **GoCompare**, **The Zebra**, **Beesafe**, **Link4**, **Policygenius**, **Marshmallow**, **Getsafe**, **Feather**, **Compare the Market**, **Confused.com**, **Root Insurance**, **Progressive**, **Hedvig**, **Trasti**, **Warta**, **Ominimo**, **Pevno**, **Redclick**, **Klik.cz**, **Rixo.cz**, **Lovys**, **Pillow.cz**, **Jerry**, **Hugo**, **Cleverea**, **CHECK24**, **Poliseo**, **ManyPets**
 - przy nazwie strony flaga kraju rynku (🇵🇱 Polska, 🇺🇸 USA, 🇬🇧 UK, 🇩🇪 Niemcy, 🇸🇪 Szwecja, 🇨🇿 Czechy, 🇫🇷 Francja) — na kartach, w nagłówku flow, w chipach i w panelu bocznym
 - osobno **Desktop** i **Mobile**; w trybie Mobile nie ma stron bez ekranów mobile (i odwrotnie) — liczone z `images.json`
 - we flow: poprzedni / następny ekran (przyciski ‹ ›, strzałki ← →, swipe) z licznikiem „N / total”; klik w ekran otwiera powiększony podgląd (Esc zamyka)
@@ -196,3 +196,7 @@ Logowanie numerem telefonu + 6-cyfrowy kod SMS; bez polisy kod nie przychodzi, w
 ### Poliseo
 
 Poliseo (https://poliseo.pl/) — polska porównywarka (PL). Kalkulator OC/AC: numer rejestracyjny i dane startowe, ręczny wybór pojazdu (brak wyniku po numerze; Toyota Corolla 1.6 2018), szczegóły pojazdu, krok „Właściciel” (zgody marketingowe), obowiązkowy numer telefonu przed ofertami, lista 17 ofert (od 6 239 zł) i szczegóły oferty TUZ. Desktop 10 kroków, mobile 10 — `images/poliseo/{desktop,mobile}/`.
+
+### ManyPets
+
+ManyPets (https://manypets.com/uk/) — brytyjski insurtech ubezpieczeń dla zwierząt (UK). Pełny flow wyceny i checkoutu dla psa (Labrador, 3 lata): dane zwierzaka i właściciela, 3 plany lifetime (Essential / Standard / Complete Care) z tabelą porównawczą, konfiguracja udziału własnego (excess i co-payment), dodatki opcjonalne (24/7 vet advice, 20% MoneyBack), modal upsellu, podsumowanie planu, oświadczenia i założenia polisowe, formularz checkoutu oraz ekran płatności Direct Debit (GoCardless). Desktop 26 kroków, mobile 21 — `images/manypets/{desktop,mobile}/`.

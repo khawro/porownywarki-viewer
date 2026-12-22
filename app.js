@@ -34,6 +34,7 @@
     balcia: "Balcia",
     check24: "CHECK24",
     poliseo: "Poliseo",
+    manypets: "ManyPets",
   };
 
   // Rynek przechwyconego flow (kraj strony/aplikacji). Każdy nowy site → dopisz tutaj.
@@ -72,6 +73,7 @@
     balcia: "PL",
     check24: "DE",
     poliseo: "PL",
+    manypets: "GB",
   };
 
   // Strony ukryte w galerii (pliki i wpisy w images.json zostają). Aby przywrócić — usuń id z listy.
