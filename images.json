@@ -21811,5 +21811,606 @@
     "description": "Płatność i e-podpis – zgody na podpis elektroniczny i dopisek Roof Surfacing Payment Schedule oraz przycisk „Purchase your policy”.",
     "width": 1170,
     "height": 2532
+  },
+  {
+    "site": "nextinsurance",
+    "device": "desktop",
+    "step": 1,
+    "tag": "home",
+    "tags": [
+      "home"
+    ],
+    "path": "images/nextinsurance/desktop/01-landing.webp",
+    "description": "Strona główna ERGO NEXT Insurance (US) – ubezpieczenia dla małych firm (General Liability, Workers' Comp, BOP, E&O), 750 000+ klientów i ocena 4.7/5.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "nextinsurance",
+    "device": "desktop",
+    "step": 2,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/nextinsurance/desktop/02-get-started-industry.webp",
+    "description": "Kalkulator (krok 1: Start) – wybór branży firmy (Construction, Food & Beverage, Retail, Offices & Professionals, Cleaning) oraz stanu w USA.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "nextinsurance",
+    "device": "desktop",
+    "step": 3,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/nextinsurance/desktop/03-profession-search.webp",
+    "description": "Wybór rodzaju działalności („Which of these business types best describe your business?”) – wyszukiwarka zawodu i lista popularnych usług.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "nextinsurance",
+    "device": "desktop",
+    "step": 4,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/nextinsurance/desktop/04-email-capture.webp",
+    "description": "Zapisanie wyceny dla Graphic Designer – pole adresu e-mail i link do logowania dla istniejących klientów.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "nextinsurance",
+    "device": "desktop",
+    "step": 5,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/nextinsurance/desktop/05-business-name-search.webp",
+    "description": "Wyszukiwanie nazwy firmy („Now, let's find your business”) z automatycznymi podpowiedziami firm z bazy.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "nextinsurance",
+    "device": "desktop",
+    "step": 6,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/nextinsurance/desktop/06-business-address.webp",
+    "description": "Dane adresowe firmy („Let's get some more info”) – nazwa DBA (Doe Design Studio) i główny adres działalności (2204 Hartford Rd, Austin, TX).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "nextinsurance",
+    "device": "desktop",
+    "step": 7,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/nextinsurance/desktop/07-ownership-structure.webp",
+    "description": "Forma prawna działalności („About your ownership structure”) – Sole Proprietorship, Partnership, LLC, Corporation, Trust.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "nextinsurance",
+    "device": "desktop",
+    "step": 8,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/nextinsurance/desktop/08-owner-contact.webp",
+    "description": "Dane kontaktowe właściciela firmy – imię, nazwisko, telefon i opcjonalna zgoda na SMS.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "nextinsurance",
+    "device": "desktop",
+    "step": 9,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/nextinsurance/desktop/09-coverage-date.webp",
+    "description": "Wybór daty rozpoczęcia ochrony („About your coverage date” – Today).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "nextinsurance",
+    "device": "desktop",
+    "step": 10,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/nextinsurance/desktop/10-current-coverage.webp",
+    "description": "Pytanie o obecne ubezpieczenie E&O / Professional Liability („About your current coverage” – Yes / No).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "nextinsurance",
+    "device": "desktop",
+    "step": 11,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/nextinsurance/desktop/11-employees.webp",
+    "description": "Liczba pracowników firmy („About your employees” – 0, z podpowiedzią dotyczącą właścicieli i podwykonawców).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "nextinsurance",
+    "device": "desktop",
+    "step": 12,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/nextinsurance/desktop/12-revenue.webp",
+    "description": "Przewidywany przychód w kolejnych 12 miesiącach („About your revenue” – $80,000).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "nextinsurance",
+    "device": "desktop",
+    "step": 13,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/nextinsurance/desktop/13-largest-contract.webp",
+    "description": "Wartość największego kontraktu w ostatnich 12 miesiącach („About your largest contract” – poniżej $100k / $100k–$250k / powyżej $250k).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "nextinsurance",
+    "device": "desktop",
+    "step": 14,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/nextinsurance/desktop/14-services.webp",
+    "description": "Zakres świadczonych usług („About your services”) – wybór obszarów działalności (Creative & Professional Services: Fashion, Design, Interior Decorating).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "nextinsurance",
+    "device": "desktop",
+    "step": 15,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/nextinsurance/desktop/15-services-scrolled.webp",
+    "description": "Dalsza część listy usług – obszary specjalistyczne (IT, Real Estate, Finance, Energy, Government, Medical).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "nextinsurance",
+    "device": "desktop",
+    "step": 16,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/nextinsurance/desktop/16-about-services.webp",
+    "description": "Pytania o branże podwyższonego ryzyka (lotnictwo, krypto, hazard, energetyka itp. lub „None of the above”).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "nextinsurance",
+    "device": "desktop",
+    "step": 17,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/nextinsurance/desktop/17-work-locations.webp",
+    "description": "Podział miejsca wykonywania pracy („About your work locations”) – 100% biuro/dom vs 0% u klientów.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "nextinsurance",
+    "device": "desktop",
+    "step": 18,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/nextinsurance/desktop/18-business-history.webp",
+    "description": "Historia firmy („About your business history”) – pytania o bankructwo, wyroki i spory sądowe w ostatnich latach.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "nextinsurance",
+    "device": "desktop",
+    "step": 19,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/nextinsurance/desktop/19-insurance-claims.webp",
+    "description": "Historia szkodowości („About your insurance claims”) – czy w ostatnich 3 latach zgłoszono roszczenia.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "nextinsurance",
+    "device": "desktop",
+    "step": 20,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/nextinsurance/desktop/20-review-prefilled.webp",
+    "description": "Przegląd danych uzupełnionych z baz zewnętrznych („Let's review what we filled out for you”) – lokalizacja i oświadczenia polisowe.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "nextinsurance",
+    "device": "desktop",
+    "step": 21,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/nextinsurance/desktop/21-workers-comp-upsell.webp",
+    "description": "Ekran upsellu „Cover yourself with Workers' Compensation” wraz z podglądem dotychczasowej wyceny w toku (E&O + Property).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "nextinsurance",
+    "device": "desktop",
+    "step": 22,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/nextinsurance/desktop/22-addons.webp",
+    "description": "Wybór dodatkowych ryzyk („Do you need any of these common coverages?”) – EPLI, Cyber Starter Package oraz Hired & Non-Owned Auto (HNOA).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "nextinsurance",
+    "device": "desktop",
+    "step": 23,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/nextinsurance/desktop/23-quote-customize.webp",
+    "description": "Konfigurator oferty (krok 4: Quote) – 3 warianty (Basic / Premier / Deluxe) dla E&O i General Liability oraz podgląd certyfikatu ubezpieczenia (COI) i podsumowanie $83.10/mies.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "nextinsurance",
+    "device": "desktop",
+    "step": 24,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/nextinsurance/desktop/24-quote-scrolled.webp",
+    "description": "Konfigurator oferty – sekcja Property (Basic / Premier / Deluxe) oraz podsumowanie pakietu z przyciskiem „Checkout”.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "nextinsurance",
+    "device": "desktop",
+    "step": 25,
+    "tag": "payment",
+    "tags": [
+      "payment",
+      "checkout"
+    ],
+    "path": "images/nextinsurance/desktop/25-checkout-payment.webp",
+    "description": "Checkout i płatność (krok 5: Purchase) – „Review & Purchase”: formularz karty lub konta bankowego, podsumowanie płatności miesięcznych (Due today $87.09 z opłatą $3.99) i przycisk „Purchase coverage”.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "nextinsurance",
+    "device": "mobile",
+    "step": 1,
+    "tag": "home",
+    "tags": [
+      "home"
+    ],
+    "path": "images/nextinsurance/mobile/01-landing.webp",
+    "description": "Strona główna ERGO NEXT Insurance (US) – ubezpieczenia dla małych firm z listą głównych polis (General Liability, Workers' Comp, BOP, E&O) i CTA „Get Instant Quote”.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "nextinsurance",
+    "device": "mobile",
+    "step": 2,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/nextinsurance/mobile/02-industry-state.webp",
+    "description": "Kalkulator (krok 1: Start) – wybór branży firmy w kafelkach i pola wyboru stanu w USA.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "nextinsurance",
+    "device": "mobile",
+    "step": 3,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/nextinsurance/mobile/03-business-type.webp",
+    "description": "Wybór typu działalności („Which of these business types best describe your business?”) – wyszukiwarka zawodu i popularne usługi.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "nextinsurance",
+    "device": "mobile",
+    "step": 4,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/nextinsurance/mobile/04-email.webp",
+    "description": "Zapisanie wyceny dla Graphic Designers – pole adresu e-mail i link do logowania.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "nextinsurance",
+    "device": "mobile",
+    "step": 5,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/nextinsurance/mobile/05-business-needs.webp",
+    "description": "Krok 2 (Coverage) – „Tell us about your business” (pracownicy, sprzęt, biuro, pojazdy firmowe).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "nextinsurance",
+    "device": "mobile",
+    "step": 6,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/nextinsurance/mobile/06-gl-recommendation.webp",
+    "description": "Rekomendacja pakietu General Liability (zawierającego Professional Liability / E&O) przed wypełnieniem wniosku.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "nextinsurance",
+    "device": "mobile",
+    "step": 7,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/nextinsurance/mobile/07-about-you.webp",
+    "description": "Krok 3 (Application) – „Tell us about you”: imię, nazwisko, telefon, zgoda SMS oraz nazwa firmy / DBA.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "nextinsurance",
+    "device": "mobile",
+    "step": 8,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/nextinsurance/mobile/08-business-address.webp",
+    "description": "Adres główny firmy (2204 Hartford Rd, Austin, TX 78703) i potwierdzenie adresu korespondencyjnego.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "nextinsurance",
+    "device": "mobile",
+    "step": 9,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/nextinsurance/mobile/09-ownership-structure.webp",
+    "description": "Forma prawna działalności (Individual / Sole Proprietorship) oraz rok założenia firmy (2022).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "nextinsurance",
+    "device": "mobile",
+    "step": 10,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/nextinsurance/mobile/10-locations.webp",
+    "description": "Pytanie o stałe lokalizacje poza Teksasem („About your locations” – Yes / No).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "nextinsurance",
+    "device": "mobile",
+    "step": 11,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/nextinsurance/mobile/11-work-locations.webp",
+    "description": "Lista stałych lokalizacji firmy („Let's learn about your business locations” – Primary Location w Austin, TX + opcja „Add Location”).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "nextinsurance",
+    "device": "mobile",
+    "step": 12,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/nextinsurance/mobile/12-employees.webp",
+    "description": "Liczba właścicieli (1) i pracowników (0) w firmie („About your business”).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "nextinsurance",
+    "device": "mobile",
+    "step": 13,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/nextinsurance/mobile/13-revenue.webp",
+    "description": "Przewidywany przychód ze sprzedaży w kolejnych 12 miesiącach ($80,000).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "nextinsurance",
+    "device": "mobile",
+    "step": 14,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/nextinsurance/mobile/14-about-work-claims.webp",
+    "description": "Historia ubezpieczenia i firmy („About your work”) – wcześniejsze wypowiedzenia, wyroki, bankructwo, pozwy.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "nextinsurance",
+    "device": "mobile",
+    "step": 15,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/nextinsurance/mobile/15-insurance-claims-start-date.webp",
+    "description": "Historia szkodowości w ostatnich 3 latach (No) oraz wybór daty startu ochrony (Today).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "nextinsurance",
+    "device": "mobile",
+    "step": 16,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/nextinsurance/mobile/16-workers-comp-upsell.webp",
+    "description": "Ekran upsellu „Cover yourself with Workers' Compensation” z wyjaśnieniem korzyści dla właściciela.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "nextinsurance",
+    "device": "mobile",
+    "step": 17,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/nextinsurance/mobile/17-addons.webp",
+    "description": "Dodatkowe ryzyka (krok 4: Quote) – przełączniki EPLI, Cyber Starter Package oraz Hired & Non-Owned Auto (HNOA).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "nextinsurance",
+    "device": "mobile",
+    "step": 18,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/nextinsurance/mobile/18-quote-top.webp",
+    "description": "Podgląd oferty dla Graphic Designers – karta certyfikatu „Doe Design Studio”, podsumowanie $270.75/mies., limity General Liability ($2M/$1M, Cyber $25K, E&O) i przyciski „Modify” / „Checkout”.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "nextinsurance",
+    "device": "mobile",
+    "step": 19,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/nextinsurance/mobile/19-quote-customize-scrolled.webp",
+    "description": "Konfigurator „Modify your insurance” – porównanie wariantów Basic ($31.09/mies.), Premier ($264.17/mies.) i Deluxe ($270.75/mies., Industry standard) oraz CTA „Checkout”.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "nextinsurance",
+    "device": "mobile",
+    "step": 20,
+    "tag": "checkout",
+    "tags": [
+      "checkout",
+      "payment"
+    ],
+    "path": "images/nextinsurance/mobile/20-review-purchase.webp",
+    "description": "Checkout (krok 5: Purchase) – „Review & Purchase”: podsumowanie płatności miesięcznych (First payment $270.75, Service fee $3.99, Due today $274.74) i sekcja wyboru płatności.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "nextinsurance",
+    "device": "mobile",
+    "step": 21,
+    "tag": "payment",
+    "tags": [
+      "payment",
+      "checkout"
+    ],
+    "path": "images/nextinsurance/mobile/21-review-purchase-payment.webp",
+    "description": "Płatność – formularz karty (Name on card, Card number, MM/YY), opcja Bank Account, nota prawna i przycisk „Purchase coverage” ($274.74).",
+    "width": 1170,
+    "height": 2532
   }
 ]

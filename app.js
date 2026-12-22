@@ -45,6 +45,7 @@
     wygodnie: "Wygodnie.pl",
     uniqa: "UNIQA",
     kin: "Kin",
+    nextinsurance: "ERGO NEXT Insurance",
   };
 
   // Rynek przechwyconego flow (kraj strony/aplikacji). Każdy nowy site → dopisz tutaj.
@@ -94,6 +95,7 @@
     wygodnie: "PL",
     uniqa: "PL",
     kin: "US",
+    nextinsurance: "US",
   };
 
   // Strony ukryte w galerii (pliki i wpisy w images.json zostają). Aby przywrócić — usuń id z listy.

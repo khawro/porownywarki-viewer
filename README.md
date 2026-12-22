@@ -2,7 +2,7 @@
 
 Statyczna web-aplikacja (styl Mobbin) do podglądu screenshotów flow OC:
 
-- **Rankomat**, **Kiosk Polis**, **Insurify**, **NerdWallet**, **Lemonade**, **Mubi**, **GoCompare**, **The Zebra**, **Beesafe**, **Link4**, **Policygenius**, **Marshmallow**, **Getsafe**, **Feather**, **Compare the Market**, **Confused.com**, **Root Insurance**, **Progressive**, **Hedvig**, **Trasti**, **Warta**, **Ominimo**, **Pevno**, **Redclick**, **Klik.cz**, **Rixo.cz**, **Lovys**, **Pillow.cz**, **Jerry**, **Hugo**, **Cleverea**, **CHECK24**, **Poliseo**, **ManyPets**, **Dalma**, **Hippo**, **Laka**, **Allianz Direct**, **InShared**, **CUK Ubezpieczenia**, **Punkta**, **Wygodnie.pl**, **UNIQA**, **Kin**
+- **Rankomat**, **Kiosk Polis**, **Insurify**, **NerdWallet**, **Lemonade**, **Mubi**, **GoCompare**, **The Zebra**, **Beesafe**, **Link4**, **Policygenius**, **Marshmallow**, **Getsafe**, **Feather**, **Compare the Market**, **Confused.com**, **Root Insurance**, **Progressive**, **Hedvig**, **Trasti**, **Warta**, **Ominimo**, **Pevno**, **Redclick**, **Klik.cz**, **Rixo.cz**, **Lovys**, **Pillow.cz**, **Jerry**, **Hugo**, **Cleverea**, **CHECK24**, **Poliseo**, **ManyPets**, **Dalma**, **Hippo**, **Laka**, **Allianz Direct**, **InShared**, **CUK Ubezpieczenia**, **Punkta**, **Wygodnie.pl**, **UNIQA**, **Kin**, **ERGO NEXT Insurance**
 - przy nazwie strony flaga kraju rynku (🇵🇱 Polska, 🇺🇸 USA, 🇬🇧 UK, 🇩🇪 Niemcy, 🇸🇪 Szwecja, 🇨🇿 Czechy, 🇫🇷 Francja) — na kartach, w nagłówku flow, w chipach i w panelu bocznym
 - osobno **Desktop** i **Mobile**; w trybie Mobile nie ma stron bez ekranów mobile (i odwrotnie) — liczone z `images.json`
 - we flow: poprzedni / następny ekran (przyciski ‹ ›, strzałki ← →, swipe) z licznikiem „N / total”; klik w ekran otwiera powiększony podgląd (Esc zamyka)
@@ -240,3 +240,7 @@ UNIQA (https://www.uniqa.pl/ubezpieczenie-oc-ac/) — direct dużego TU w Polsce
 ### Kin
 
 Kin (https://www.kin.com/) — amerykański insurtech ubezpieczeń domu (US). Pełny flow wyceny i checkoutu dla nieruchomości w Austin, TX: wpisanie adresu, dane właściciela, typ polisy i nieruchomości, wizualny wybór materiału elewacji, porównanie 3 wariantów (Kin Basics $3,457 / Kin Plus $6,312 / Kin Premium $8,059), konfiguracja udziałów własnych i dodatków, kredyt hipoteczny, pytania underwritingowe, płatność kartą z wyborem harmonogramu (1/2/4 raty) oraz ekran e-podpisu („Purchase your policy”). Desktop 21 kroków, mobile 21 — `images/kin/{desktop,mobile}/`.
+
+### ERGO NEXT Insurance
+
+ERGO NEXT Insurance (https://www.nextinsurance.com/) — amerykański insurtech B2B dla małych firm (US). Pełny flow wyceny i checkoutu dla studia graficznego (Doe Design Studio, Austin, TX): wybór branży i zawodu, dane firmy i właściciela, przychód i historia szkodowości, upsell Workers' Comp oraz dodatki (EPLI, Cyber, HNOA), 3-wariantowy konfigurator oferty (Basic / Premier / Deluxe) z podglądem certyfikatu COI oraz ekran „Review & Purchase” z płatnością kartą lub kontem bankowym. Desktop 25 kroków, mobile 21 — `images/nextinsurance/{desktop,mobile}/`.
