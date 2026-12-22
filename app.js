@@ -36,6 +36,7 @@
     poliseo: "Poliseo",
     manypets: "ManyPets",
     dalma: "Dalma",
+    hippo: "Hippo",
   };
 
   // Rynek przechwyconego flow (kraj strony/aplikacji). Każdy nowy site → dopisz tutaj.
@@ -76,6 +77,7 @@
     poliseo: "PL",
     manypets: "GB",
     dalma: "DE",
+    hippo: "US",
   };
 
   // Strony ukryte w galerii (pliki i wpisy w images.json zostają). Aby przywrócić — usuń id z listy.

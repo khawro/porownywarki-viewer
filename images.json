@@ -18774,5 +18774,317 @@
     "description": "Płatność – „Enter your payment details” (37,39 €/mies., do zapłaty dziś 37,39 €) z wyborem karty płatniczej lub SEPA Debit (Stripe).",
     "width": 1170,
     "height": 2532
+  },
+  {
+    "site": "hippo",
+    "device": "desktop",
+    "step": 1,
+    "tag": "home",
+    "tags": [
+      "home"
+    ],
+    "path": "images/hippo/desktop/01-landing.webp",
+    "description": "Strona główna Hippo (US) – ubezpieczenie domu, statystyki (500K+ ubezpieczonych, 70+ partnerów, 4.8 w App Store) i CTA „Get your free quote”.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "hippo",
+    "device": "desktop",
+    "step": 2,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/hippo/desktop/02-address-entry.webp",
+    "description": "Kalkulator – wpisanie adresu nieruchomości w USA („Let's start with your home address”).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "hippo",
+    "device": "desktop",
+    "step": 3,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/hippo/desktop/03-coverage-type.webp",
+    "description": "Wybór poziomu ochrony („What type of coverage are you looking for?”) – Basic, Somewhere in between lub Enhanced.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "hippo",
+    "device": "desktop",
+    "step": 4,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/hippo/desktop/04-property-type.webp",
+    "description": "Wybór typu nieruchomości („What type of property is it?”) – House lub Condo.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "hippo",
+    "device": "desktop",
+    "step": 5,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/hippo/desktop/05-occupants.webp",
+    "description": "Pytanie o lokatorów („Who is living in the property?”) – właściciel (Me), najemca (Renter) lub pustostan/remont (Vacant).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "hippo",
+    "device": "desktop",
+    "step": 6,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/hippo/desktop/06-policy-start.webp",
+    "description": "Wybór planowanej daty startu polisy – This week, A few weeks from now, A couple of months from now lub Just browsing.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "hippo",
+    "device": "desktop",
+    "step": 7,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/hippo/desktop/07-auto-preference.webp",
+    "description": "Pytanie o pakiet z ubezpieczeniem auta („Interested in exploring auto insurance too?”) – Yes, Not right now lub I don't own a car.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "hippo",
+    "device": "desktop",
+    "step": 8,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/hippo/desktop/08-about-yourself-filled.webp",
+    "description": "Dane właściciela („Whose name will be on the policy?”) – imię, nazwisko, data urodzenia, e-mail, telefon testowy i opcjonalna zgoda SMS.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "hippo",
+    "device": "desktop",
+    "step": 9,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/hippo/desktop/09-home-general-info.webp",
+    "description": "Prefill danych domu z baz publicznych („We found your home!”) – krok 1/3: typ domu (Detached home), rok budowy (1939), metraż (2050 sq ft), łazienki, liczba pięter i basen.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "hippo",
+    "device": "desktop",
+    "step": 10,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/hippo/desktop/10-foundation-walls.webp",
+    "description": "Szczegóły konstrukcji (krok 2/3: Foundations & walls) – wybór elewacji z miniaturami (Wood siding), konstrukcji ścian (Wood framing) i fundamentów.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "hippo",
+    "device": "desktop",
+    "step": 11,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/hippo/desktop/11-roof-details.webp",
+    "description": "Szczegóły dachu (krok 3/3: Roof details) – wybór materiału pokrycia (Architectural asphalt shingles) oraz kształtu dachu (Gable) z ikonami.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "hippo",
+    "device": "desktop",
+    "step": 12,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/hippo/desktop/12-compare-offers-gate.webp",
+    "description": "Lista spersonalizowanych ofert partnerskich (Progressive, Homeowners of America $219.08/mies., Annex Risk, Liberty Mutual $361.33/mies., Farmers) – zamiast bezpośredniego checkoutu online Hippo wyświetla bramkę „Request call” / przekierowanie do partnerów.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "hippo",
+    "device": "mobile",
+    "step": 1,
+    "tag": "home",
+    "tags": [
+      "home"
+    ],
+    "path": "images/hippo/mobile/01-landing.webp",
+    "description": "Strona główna Hippo (US) – ubezpieczenie domu, statystyki (500K+, 70+ partnerów, 4.8 w App Store) i CTA „Get your free quote”.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "hippo",
+    "device": "mobile",
+    "step": 2,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/hippo/mobile/02-coverage-type.webp",
+    "description": "Wybór poziomu ochrony („What type of coverage are you looking for?”) – Basic, Somewhere in between lub Enhanced.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "hippo",
+    "device": "mobile",
+    "step": 3,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/hippo/mobile/03-property-type.webp",
+    "description": "Wybór typu nieruchomości („What type of property is it?”) – House lub Condo.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "hippo",
+    "device": "mobile",
+    "step": 4,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/hippo/mobile/04-occupants.webp",
+    "description": "Pytanie o lokatorów („Who is living in the property?”) – właściciel (Me), najemca (Renter) lub pustostan/remont (Vacant).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "hippo",
+    "device": "mobile",
+    "step": 5,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/hippo/mobile/05-policy-start.webp",
+    "description": "Wybór planowanej daty startu polisy – This week, A few weeks from now, A couple of months from now lub Just browsing.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "hippo",
+    "device": "mobile",
+    "step": 6,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/hippo/mobile/06-auto-preference.webp",
+    "description": "Pytanie o zainteresowanie pakietem z ubezpieczeniem auta („Interested in exploring auto insurance too?”).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "hippo",
+    "device": "mobile",
+    "step": 7,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/hippo/mobile/07-about-yourself.webp",
+    "description": "Dane właściciela („Whose name will be on the policy?”) – imię, nazwisko, data urodzenia, e-mail i telefon testowy.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "hippo",
+    "device": "mobile",
+    "step": 8,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/hippo/mobile/08-home-general-info.webp",
+    "description": "Prefill danych domu („We found your home!”) – krok 1/3: Detached home, rok budowy 1939, 2050 sq ft, liczba łazienek i lokali.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "hippo",
+    "device": "mobile",
+    "step": 9,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/hippo/mobile/09-foundation-walls.webp",
+    "description": "Szczegóły konstrukcji (krok 2/3: Foundations & walls) – wybór elewacji z miniaturami (Wood siding) i konstrukcji ścian (Wood framing).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "hippo",
+    "device": "mobile",
+    "step": 10,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/hippo/mobile/10-roof-details.webp",
+    "description": "Szczegóły dachu (krok 3/3: Roof details) – wybór pokrycia (Architectural asphalt shingles) oraz kształtu dachu (Gable) z ikonami.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "hippo",
+    "device": "mobile",
+    "step": 11,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/hippo/mobile/11-compare-offers-top.webp",
+    "description": "Lista ofert partnerskich („Personalized insurance options just for you” – Farmers z przekierowaniem „Get a quote”, Progressive $196.70/mies., Homeowners of America $219.08/mies.) z bramką „Request call”.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "hippo",
+    "device": "mobile",
+    "step": 12,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/hippo/mobile/12-compare-offers-scrolled.webp",
+    "description": "Dalsza część listy ofert partnerskich (Homeowners of America $219.08/mies., Annex Risk $306.69/mies., Liberty Mutual $361.33/mies.) – zamiast bezpośredniego checkoutu online Hippo wyświetla bramkę „Request call” / przekierowanie do partnerów.",
+    "width": 1170,
+    "height": 2532
   }
 ]

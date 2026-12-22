@@ -2,7 +2,7 @@
 
 Statyczna web-aplikacja (styl Mobbin) do podglądu screenshotów flow OC:
 
-- **Rankomat**, **Kiosk Polis**, **Insurify**, **NerdWallet**, **Lemonade**, **Mubi**, **GoCompare**, **The Zebra**, **Beesafe**, **Link4**, **Policygenius**, **Marshmallow**, **Getsafe**, **Feather**, **Compare the Market**, **Confused.com**, **Root Insurance**, **Progressive**, **Hedvig**, **Trasti**, **Warta**, **Ominimo**, **Pevno**, **Redclick**, **Klik.cz**, **Rixo.cz**, **Lovys**, **Pillow.cz**, **Jerry**, **Hugo**, **Cleverea**, **CHECK24**, **Poliseo**, **ManyPets**, **Dalma**
+- **Rankomat**, **Kiosk Polis**, **Insurify**, **NerdWallet**, **Lemonade**, **Mubi**, **GoCompare**, **The Zebra**, **Beesafe**, **Link4**, **Policygenius**, **Marshmallow**, **Getsafe**, **Feather**, **Compare the Market**, **Confused.com**, **Root Insurance**, **Progressive**, **Hedvig**, **Trasti**, **Warta**, **Ominimo**, **Pevno**, **Redclick**, **Klik.cz**, **Rixo.cz**, **Lovys**, **Pillow.cz**, **Jerry**, **Hugo**, **Cleverea**, **CHECK24**, **Poliseo**, **ManyPets**, **Dalma**, **Hippo**
 - przy nazwie strony flaga kraju rynku (🇵🇱 Polska, 🇺🇸 USA, 🇬🇧 UK, 🇩🇪 Niemcy, 🇸🇪 Szwecja, 🇨🇿 Czechy, 🇫🇷 Francja) — na kartach, w nagłówku flow, w chipach i w panelu bocznym
 - osobno **Desktop** i **Mobile**; w trybie Mobile nie ma stron bez ekranów mobile (i odwrotnie) — liczone z `images.json`
 - we flow: poprzedni / następny ekran (przyciski ‹ ›, strzałki ← →, swipe) z licznikiem „N / total”; klik w ekran otwiera powiększony podgląd (Esc zamyka)
@@ -204,3 +204,7 @@ ManyPets (https://manypets.com/uk/) — brytyjski insurtech ubezpieczeń dla zwi
 ### Dalma
 
 Dalma (https://www.dalma.co/en-de) — ubezpieczenie dla zwierząt na rynek niemiecki (DE, interfejs EN). Pełny flow wyceny i checkoutu dla psa (Labrador Retriever, ur. maj 2023): wybór typu polisy (Health vs Liability), dane zwierzaka, ekran „tribe” (zniżka 15% na kolejne zwierzęta), 4 pakiety (Surgery / Comfort / Premium / Ultimate) z wyborem poziomu zwrotu (80%), dodatek OC psa, historia medyczna, data startu, formularz danych właściciela, koszyk z kodem promocyjnym i zgodami IPID oraz ekran płatności kartą lub SEPA Debit (Stripe). Desktop 21 kroków, mobile 20 — `images/dalma/{desktop,mobile}/`.
+
+### Hippo
+
+Hippo (https://www.hippo.com/) — amerykański insurtech ubezpieczeń domu (US). Kalkulator wyceny nieruchomości z prefillem danych z baz publicznych: adres, poziom ochrony, typ nieruchomości i lokatorzy, start polisy, preferencja pakietu auto, dane właściciela, 3-krokowy podgląd parametrów domu (ogólne, ściany/fundamenty, dach z ikonami) oraz lista ofert partnerskich (Progressive, Homeowners of America, Annex Risk, Liberty Mutual, Farmers) z bramką „Request call” / przekierowaniem zamiast bezpośredniego checkoutu online. Desktop 12 kroków, mobile 12 — `images/hippo/{desktop,mobile}/`.
