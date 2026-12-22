@@ -44,6 +44,7 @@
     punkta: "Punkta",
     wygodnie: "Wygodnie.pl",
     uniqa: "UNIQA",
+    kin: "Kin",
   };
 
   // Rynek przechwyconego flow (kraj strony/aplikacji). Każdy nowy site → dopisz tutaj.
@@ -92,6 +93,7 @@
     punkta: "PL",
     wygodnie: "PL",
     uniqa: "PL",
+    kin: "US",
   };
 
   // Strony ukryte w galerii (pliki i wpisy w images.json zostają). Aby przywrócić — usuń id z listy.

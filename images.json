@@ -21261,5 +21261,555 @@
     "description": "Sekcja „Dane właściciela” – obowiązkowa bramka numeru PESEL („Pole jest wymagane”) zatrzymująca flow przed kalkulacją oferty.",
     "width": 1170,
     "height": 2532
+  },
+  {
+    "site": "kin",
+    "device": "desktop",
+    "step": 1,
+    "tag": "home",
+    "tags": [
+      "home"
+    ],
+    "path": "images/kin/desktop/01-landing.webp",
+    "description": "Strona główna Kin (US) – ubezpieczenie domu z polem adresu, Trustpilot, BBB A+ i CTA „Get a quote”.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "kin",
+    "device": "desktop",
+    "step": 2,
+    "tag": "home",
+    "tags": [
+      "home"
+    ],
+    "path": "images/kin/desktop/02-address-typed.webp",
+    "description": "Strona główna z wpisanym adresem nieruchomości (2204 Hartford Rd, Austin, TX) przed uruchomieniem kalkulatora.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "kin",
+    "device": "desktop",
+    "step": 3,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/kin/desktop/03-about-you-empty.webp",
+    "description": "Dane właściciela („Enter your information to get a quote”) – pusty formularz: imię, nazwisko, data urodzenia, telefon, e-mail i zgody.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "kin",
+    "device": "desktop",
+    "step": 4,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/kin/desktop/04-about-you-filled.webp",
+    "description": "Dane właściciela – wypełnione dane testowe (John Doe, 06/15/1990, telefon, e-mail) i zaznaczona zgoda na regulamin.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "kin",
+    "device": "desktop",
+    "step": 5,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/kin/desktop/05-policy-type.webp",
+    "description": "Wybór typu polisy – Homeowners, Manufactured home lub Landlord oraz opcja pakietu z ubezpieczeniem auta (oszczędność ok. $1,016/rok).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "kin",
+    "device": "desktop",
+    "step": 6,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/kin/desktop/06-insurance-status.webp",
+    "description": "Pytanie o powód szukania polisy („What brings you to Kin today?”) – zmiana ubezpieczyciela, pierwszy zakup domu, kolejny zakup lub brak ciągłości.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "kin",
+    "device": "desktop",
+    "step": 7,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/kin/desktop/07-rental-status.webp",
+    "description": "Pytanie o wynajem nieruchomości („Do you plan to rent out this property?”) – Yes / No.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "kin",
+    "device": "desktop",
+    "step": 8,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/kin/desktop/08-residency.webp",
+    "description": "Pytanie o zamieszkanie („Do you plan to live at this property for most of the time?”) – powyżej 6 mies., do 6 mies. lub niezamieszkany.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "kin",
+    "device": "desktop",
+    "step": 9,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/kin/desktop/09-policy-start-date.webp",
+    "description": "Wybór daty rozpoczęcia ochrony („When would you like your insurance coverage to begin?” – 01/05/2027).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "kin",
+    "device": "desktop",
+    "step": 10,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/kin/desktop/10-co-applicant.webp",
+    "description": "Pytanie o współubezpieczonego („Do you want to add a co-applicant?”) – małżonek, partner lub współwłaściciel.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "kin",
+    "device": "desktop",
+    "step": 11,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/kin/desktop/11-property-type.webp",
+    "description": "Wybór typu nieruchomości – Single-family detached, Townhouse, Manufactured/mobile, Condo, Commercial, Multi-family lub Land.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "kin",
+    "device": "desktop",
+    "step": 12,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/kin/desktop/12-exterior-wall.webp",
+    "description": "Wykończenie ścian zewnętrznych („What is the exterior wall finish of your home?”) – kafle ze zdjęciami materiałów (Brick, Stucco, Vinyl, Cement Fiber, Wood, Stone, Metal).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "kin",
+    "device": "desktop",
+    "step": 13,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/kin/desktop/13-property-info-purchase-date.webp",
+    "description": "Dodatkowe pytania o nieruchomość – data zakupu domu („When did you purchase this home?”).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "kin",
+    "device": "desktop",
+    "step": 14,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/kin/desktop/14-compare-quotes.webp",
+    "description": "Porównanie 3 wariantów oferty („Pick the Quote That's Right for You”) – Kin Basics ($3,457/rok), Kin Plus ($6,312/rok, polecany – 55% klientów) i Kin Premium ($8,059/rok).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "kin",
+    "device": "desktop",
+    "step": 15,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/kin/desktop/15-review-quote-top.webp",
+    "description": "Konfigurator wybranej oferty Kin Plus ($6,312/rok) – podgląd udziałów własnych (Standard $2,500, Hurricane/Wind/Hail 2%) i głównych sum ubezpieczenia (Dwelling $604,000).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "kin",
+    "device": "desktop",
+    "step": 16,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/kin/desktop/16-review-quote-additional-coverages.webp",
+    "description": "Dalsza część konfiguratora – odpowiedzialność cywilna ($300,000), pokrycia dodatkowe (Water backup, Limited fungi, Full theft, Replacement Cost) i przycisk „Proceed to checkout”.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "kin",
+    "device": "desktop",
+    "step": 17,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/kin/desktop/17-mortgage.webp",
+    "description": "Checkout – pytanie o kredyt hipoteczny („Do you have a mortgage?”: nazwa banku, numer pożyczki lub opcja braku hipoteki).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "kin",
+    "device": "desktop",
+    "step": 18,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/kin/desktop/18-application-questions.webp",
+    "description": "Checkout – pytania underwritingowe („Before we sign your application”) dotyczące działalności w domu, historii szkód i stanu technicznego.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "kin",
+    "device": "desktop",
+    "step": 19,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/kin/desktop/19-application-questions-answered.webp",
+    "description": "Checkout – udzielone odpowiedzi (No) na wszystkie 4 pytania underwritingowe i aktywny przycisk „Continue”.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "kin",
+    "device": "desktop",
+    "step": 20,
+    "tag": "payment",
+    "tags": [
+      "payment",
+      "checkout"
+    ],
+    "path": "images/kin/desktop/20-sign-policy-payment-top.webp",
+    "description": "Płatność i podpis („Sign your policy”) – formularz karty kredytowej/debetowej (imię, numer, data ważności, CVC, adres rozliczeniowy) i początek wyboru harmonogramu płatności.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "kin",
+    "device": "desktop",
+    "step": 21,
+    "tag": "payment",
+    "tags": [
+      "payment",
+      "checkout"
+    ],
+    "path": "images/kin/desktop/21-sign-policy-schedule-esign.webp",
+    "description": "Płatność i e-podpis – wybór harmonogramu (1, 2 lub 4 raty), zgody na podpis elektroniczny („Electronically sign your application”) i przycisk „Purchase your policy”.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "kin",
+    "device": "mobile",
+    "step": 1,
+    "tag": "home",
+    "tags": [
+      "home"
+    ],
+    "path": "images/kin/mobile/01-landing.webp",
+    "description": "Strona główna Kin (US) – ubezpieczenie domu z polem adresu, Trustpilot, BBB A+ i przyciskiem „Get a quote”.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "kin",
+    "device": "mobile",
+    "step": 2,
+    "tag": "home",
+    "tags": [
+      "home"
+    ],
+    "path": "images/kin/mobile/02-address-typed.webp",
+    "description": "Strona główna z wpisanym adresem nieruchomości (2204 Hartford Rd, Austin, TX 78703).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "kin",
+    "device": "mobile",
+    "step": 3,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/kin/mobile/03-about-you-empty.webp",
+    "description": "Dane właściciela („Enter your information to get a quote”) – pusty formularz: imię, nazwisko, data urodzenia i telefon.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "kin",
+    "device": "mobile",
+    "step": 4,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/kin/mobile/04-about-you-filled.webp",
+    "description": "Dane właściciela – wypełnione dane testowe (John Doe, 06/15/1990, telefon, e-mail) i zaznaczona zgoda na regulamin.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "kin",
+    "device": "mobile",
+    "step": 5,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/kin/mobile/05-policy-type.webp",
+    "description": "Wybór typu polisy – Homeowners, Manufactured home lub Landlord oraz opcja pakietu home + auto.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "kin",
+    "device": "mobile",
+    "step": 6,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/kin/mobile/06-insurance-status.webp",
+    "description": "Pytanie „What brings you to Kin today?” – zmiana ubezpieczyciela, zakup domu lub brak ciągłości ochrony.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "kin",
+    "device": "mobile",
+    "step": 7,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/kin/mobile/07-rental-status.webp",
+    "description": "Pytanie o wynajem nieruchomości („Do you plan to rent out this property?”) – Yes / No.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "kin",
+    "device": "mobile",
+    "step": 8,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/kin/mobile/08-residency.webp",
+    "description": "Pytanie o zamieszkanie („Do you plan to live at this property for most of the time?”).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "kin",
+    "device": "mobile",
+    "step": 9,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/kin/mobile/09-policy-start-date.webp",
+    "description": "Wybór daty startu ochrony („When would you like your insurance coverage to begin?” – 01/05/2027).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "kin",
+    "device": "mobile",
+    "step": 10,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/kin/mobile/10-co-applicant.webp",
+    "description": "Pytanie o współubezpieczonego („Do you want to add a co-applicant?”) – Yes / No.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "kin",
+    "device": "mobile",
+    "step": 11,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/kin/mobile/11-property-type.webp",
+    "description": "Wybór typu nieruchomości – Single-family detached, Townhouse, Manufactured/mobile home, Condo.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "kin",
+    "device": "mobile",
+    "step": 12,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/kin/mobile/12-exterior-wall.webp",
+    "description": "Wykończenie ścian zewnętrznych – kafle ze zdjęciami materiałów (Brick, Stucco, Vinyl, Cement Fiber).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "kin",
+    "device": "mobile",
+    "step": 13,
+    "tag": "details",
+    "tags": [
+      "details"
+    ],
+    "path": "images/kin/mobile/13-property-info.webp",
+    "description": "Dodatkowe pytania o nieruchomość – data zakupu domu (06/15/2018).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "kin",
+    "device": "mobile",
+    "step": 14,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/kin/mobile/14-compare-quotes.webp",
+    "description": "Porównanie 3 wariantów oferty – zakładki Kin Basics / Kin Plus ($6,312/rok, Our Best Value) / Kin Premium z sumami ubezpieczenia.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "kin",
+    "device": "mobile",
+    "step": 15,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/kin/mobile/15-review-quote-top.webp",
+    "description": "Konfigurator oferty Kin Plus ($6,312/rok) – szczegóły polisy, udziały własne oraz dolny pasek ze składką i CTA „Proceed to checkout”.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "kin",
+    "device": "mobile",
+    "step": 16,
+    "tag": "offers",
+    "tags": [
+      "offers"
+    ],
+    "path": "images/kin/mobile/16-review-quote-scrolled.webp",
+    "description": "Dalsza część konfiguratora – lista pokryć dodatkowych (Water damage, Limited fungi, Full theft, Replacement Cost) i CTA „Proceed to checkout”.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "kin",
+    "device": "mobile",
+    "step": 17,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/kin/mobile/17-mortgage.webp",
+    "description": "Checkout – pytanie o kredyt hipoteczny („Do you have a mortgage?”) z zaznaczoną opcją braku hipoteki.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "kin",
+    "device": "mobile",
+    "step": 18,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/kin/mobile/18-application-questions-unanswered.webp",
+    "description": "Checkout – pytania underwritingowe („Before we sign your application”) przed udzieleniem odpowiedzi.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "kin",
+    "device": "mobile",
+    "step": 19,
+    "tag": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "path": "images/kin/mobile/19-application-questions-answered.webp",
+    "description": "Checkout – udzielone odpowiedzi (No) na pytania underwritingowe i aktywny przycisk „Continue”.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "kin",
+    "device": "mobile",
+    "step": 20,
+    "tag": "payment",
+    "tags": [
+      "payment",
+      "checkout"
+    ],
+    "path": "images/kin/mobile/20-sign-policy-top.webp",
+    "description": "Płatność i podpis („Sign your policy”) – formularz karty kredytowej/debetowej (imię, numer karty, data ważności).",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "kin",
+    "device": "mobile",
+    "step": 21,
+    "tag": "payment",
+    "tags": [
+      "payment",
+      "checkout"
+    ],
+    "path": "images/kin/mobile/21-sign-policy-scrolled-esign.webp",
+    "description": "Płatność i e-podpis – zgody na podpis elektroniczny i dopisek Roof Surfacing Payment Schedule oraz przycisk „Purchase your policy”.",
+    "width": 1170,
+    "height": 2532
   }
 ]
