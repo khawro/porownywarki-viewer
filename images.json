@@ -20570,5 +20570,217 @@
     "description": "Checkout (krok 2: Aanvragen) – formularz „Verzekeringsgegevens” z obowiązkową bramką holenderskiego kodu RDW Meldcode (4 ostatnie cyfry VIN), na której flow się zatrzymuje.",
     "width": 1170,
     "height": 2532
+  },
+  {
+    "site": "cuk",
+    "device": "desktop",
+    "step": 1,
+    "tag": "home",
+    "tags": [
+      "home"
+    ],
+    "path": "images/cuk/desktop/01-landing.webp",
+    "description": "Strona główna CUK Ubezpieczenia (PL) – szybki formularz OC/AC (numer rejestracyjny i data urodzenia), CTA „Oblicz składkę” oraz kategorie produktów.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "cuk",
+    "device": "desktop",
+    "step": 2,
+    "tag": "vehicle",
+    "tags": [
+      "vehicle"
+    ],
+    "path": "images/cuk/desktop/02-calculator-start.webp",
+    "description": "Szybki kalkulator OC/AC online – wejście po numerze rejestracyjnym i dacie urodzenia albo link „Wypełnij formularz samodzielnie”.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "cuk",
+    "device": "desktop",
+    "step": 3,
+    "tag": "vehicle",
+    "tags": [
+      "vehicle"
+    ],
+    "path": "images/cuk/desktop/03-vehicle-empty.webp",
+    "description": "Kalkulator (krok 1: Dane pojazdu) – wybór rodzaju pojazdu (Osobowy / SUV), pusty formularz marki, modelu, wersji i numeru rejestracyjnego.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "cuk",
+    "device": "desktop",
+    "step": 4,
+    "tag": "vehicle",
+    "tags": [
+      "vehicle"
+    ],
+    "path": "images/cuk/desktop/04-vehicle-filled.webp",
+    "description": "Dane pojazdu – wypełnione parametry auta (VW Golf VIII 1.5 TSI 130 KM, benzyna, manualna skrzynia, 5 miejsc, numer rejestracyjny DW12345).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "cuk",
+    "device": "desktop",
+    "step": 5,
+    "tag": "vehicle",
+    "tags": [
+      "vehicle"
+    ],
+    "path": "images/cuk/desktop/05-vehicle-more-details.webp",
+    "description": "Informacje o ubezpieczeniu (krok 2) – start polisy, pierwsza rejestracja, rok nabycia (2021), przebieg (45 tys. km), użytkowanie za granicą, leasing i pole telefonu.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "cuk",
+    "device": "desktop",
+    "step": 6,
+    "tag": "details",
+    "tags": [
+      "details",
+      "vehicle"
+    ],
+    "path": "images/cuk/desktop/06-vehicle-phone.webp",
+    "description": "Informacje o ubezpieczeniu – uzupełniony numer telefonu (500-000-000) z opcjonalną zgodą marketingową przed przejściem do danych właściciela.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "cuk",
+    "device": "desktop",
+    "step": 7,
+    "tag": "driver",
+    "tags": [
+      "driver"
+    ],
+    "path": "images/cuk/desktop/07-owner-filled.webp",
+    "description": "Właściciele (krok 3) – wypełnione dane kierowcy (prawo jazdy od 2009, Wrocław 50-001, adres e-mail) i zgody marketingowe.",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "cuk",
+    "device": "desktop",
+    "step": 8,
+    "tag": "driver",
+    "tags": [
+      "driver",
+      "details"
+    ],
+    "path": "images/cuk/desktop/08-pesel-required-stop.webp",
+    "description": "Blokada PESEL w kroku 3 „Właściciele” – CUK wymaga podania numeru PESEL do weryfikacji zniżek w bazie UFG przed odblokowaniem listy ofert (koniec flow).",
+    "width": 1920,
+    "height": 1200
+  },
+  {
+    "site": "cuk",
+    "device": "mobile",
+    "step": 1,
+    "tag": "home",
+    "tags": [
+      "home"
+    ],
+    "path": "images/cuk/mobile/01-landing.webp",
+    "description": "Strona główna CUK Ubezpieczenia (PL) – szybki formularz OC/AC z numerem rejestracyjnym, datą urodzenia i CTA „Oblicz składkę”.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "cuk",
+    "device": "mobile",
+    "step": 2,
+    "tag": "vehicle",
+    "tags": [
+      "vehicle"
+    ],
+    "path": "images/cuk/mobile/02-calculator-start.webp",
+    "description": "Szybki kalkulator OC/AC online – wejście po numerze rejestracyjnym albo „Wypełnij formularz samodzielnie”.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "cuk",
+    "device": "mobile",
+    "step": 3,
+    "tag": "vehicle",
+    "tags": [
+      "vehicle"
+    ],
+    "path": "images/cuk/mobile/03-vehicle-empty.webp",
+    "description": "Kalkulator (krok 1: Dane pojazdu) – wybór rodzaju pojazdu (Osobowy / SUV) i puste pola marki, modelu oraz wersji.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "cuk",
+    "device": "mobile",
+    "step": 4,
+    "tag": "vehicle",
+    "tags": [
+      "vehicle"
+    ],
+    "path": "images/cuk/mobile/04-vehicle-filled.webp",
+    "description": "Dane pojazdu – wpisany numer rejestracyjny (DW12345) z podpowiedzią o 9 ubezpieczycielach i akceptacją regulaminu.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "cuk",
+    "device": "mobile",
+    "step": 5,
+    "tag": "vehicle",
+    "tags": [
+      "vehicle"
+    ],
+    "path": "images/cuk/mobile/05-vehicle-more-details.webp",
+    "description": "Informacje o ubezpieczeniu (krok 2) – rok nabycia (2021), przebieg (45 tys. km), użytkowanie za granicą, sprowadzenie, leasing i rejestracja ciężarowa.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "cuk",
+    "device": "mobile",
+    "step": 6,
+    "tag": "details",
+    "tags": [
+      "details",
+      "vehicle"
+    ],
+    "path": "images/cuk/mobile/06-vehicle-phone.webp",
+    "description": "Informacje o ubezpieczeniu – uzupełniony numer telefonu (500-000-000), opcjonalna zgoda marketingowa i przycisk „Przejdź dalej”.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "cuk",
+    "device": "mobile",
+    "step": 7,
+    "tag": "driver",
+    "tags": [
+      "driver"
+    ],
+    "path": "images/cuk/mobile/07-owner-filled.webp",
+    "description": "Właściciele (krok 3) – data wydania prawa jazdy (2009-06-15), kod pocztowy i miejscowość (50-001 Wrocław) oraz adres e-mail.",
+    "width": 1170,
+    "height": 2532
+  },
+  {
+    "site": "cuk",
+    "device": "mobile",
+    "step": 8,
+    "tag": "driver",
+    "tags": [
+      "driver",
+      "details"
+    ],
+    "path": "images/cuk/mobile/08-pesel-required-stop.webp",
+    "description": "Blokada PESEL w kroku 3 „Właściciele” – CUK wymaga podania numeru PESEL do weryfikacji zniżek w bazie UFG przed pokazaniem ofert (koniec flow).",
+    "width": 1170,
+    "height": 2532
   }
 ]

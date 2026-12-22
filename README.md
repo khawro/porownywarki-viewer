@@ -2,7 +2,7 @@
 
 Statyczna web-aplikacja (styl Mobbin) do podglądu screenshotów flow OC:
 
-- **Rankomat**, **Kiosk Polis**, **Insurify**, **NerdWallet**, **Lemonade**, **Mubi**, **GoCompare**, **The Zebra**, **Beesafe**, **Link4**, **Policygenius**, **Marshmallow**, **Getsafe**, **Feather**, **Compare the Market**, **Confused.com**, **Root Insurance**, **Progressive**, **Hedvig**, **Trasti**, **Warta**, **Ominimo**, **Pevno**, **Redclick**, **Klik.cz**, **Rixo.cz**, **Lovys**, **Pillow.cz**, **Jerry**, **Hugo**, **Cleverea**, **CHECK24**, **Poliseo**, **ManyPets**, **Dalma**, **Hippo**, **Laka**, **Allianz Direct**, **InShared**
+- **Rankomat**, **Kiosk Polis**, **Insurify**, **NerdWallet**, **Lemonade**, **Mubi**, **GoCompare**, **The Zebra**, **Beesafe**, **Link4**, **Policygenius**, **Marshmallow**, **Getsafe**, **Feather**, **Compare the Market**, **Confused.com**, **Root Insurance**, **Progressive**, **Hedvig**, **Trasti**, **Warta**, **Ominimo**, **Pevno**, **Redclick**, **Klik.cz**, **Rixo.cz**, **Lovys**, **Pillow.cz**, **Jerry**, **Hugo**, **Cleverea**, **CHECK24**, **Poliseo**, **ManyPets**, **Dalma**, **Hippo**, **Laka**, **Allianz Direct**, **InShared**, **CUK Ubezpieczenia**
 - przy nazwie strony flaga kraju rynku (🇵🇱 Polska, 🇺🇸 USA, 🇬🇧 UK, 🇩🇪 Niemcy, 🇸🇪 Szwecja, 🇨🇿 Czechy, 🇫🇷 Francja) — na kartach, w nagłówku flow, w chipach i w panelu bocznym
 - osobno **Desktop** i **Mobile**; w trybie Mobile nie ma stron bez ekranów mobile (i odwrotnie) — liczone z `images.json`
 - we flow: poprzedni / następny ekran (przyciski ‹ ›, strzałki ← →, swipe) z licznikiem „N / total”; klik w ekran otwiera powiększony podgląd (Esc zamyka)
@@ -220,3 +220,7 @@ Allianz Direct (https://www.allianzdirect.de/) — niemiecki direct ubezpieczeń
 ### InShared
 
 InShared (https://www.inshared.nl/) — holenderski direct self-service (NL). Kalkulator Autoverzekering dla VW Golfa 1.0 TSI (2021): wybór auta ręcznie lub po numerze rejestracyjnym (kenteken), dane kierowcy, porównanie 4 pakietów (WA, Beperkt Casco, Beperkt Casco EXTRA, Allrisk), konfiguracja udziału własnego (Eigen risico) i dodatków (Inzittenden, Pechhulp, pomoc prawna, NNW) oraz pierwszy krok checkoutu („Aanvragen”), gdzie flow zatrzymuje się na obowiązkowej bramce holenderskiego kodu RDW Meldcode. Desktop 10 kroków, mobile 11 — `images/inshared/{desktop,mobile}/`.
+
+### CUK Ubezpieczenia
+
+CUK Ubezpieczenia (https://cuk.pl/) — polska multiagencja i porównywarka OC/AC (PL). Kalkulator OC/AC: szybki start lub ręczny formularz pojazdu (VW Golf VIII 1.5 TSI 2021), szczegóły użytkowania i numer telefonu (krok 2) oraz dane właściciela (krok 3), gdzie flow zatrzymuje się na obowiązkowej bramce numeru PESEL wymaganej do weryfikacji zniżek w bazie UFG przed pokazaniem ofert. Desktop 8 kroków, mobile 8 — `images/cuk/{desktop,mobile}/`.

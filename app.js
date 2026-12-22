@@ -40,6 +40,7 @@
     laka: "Laka",
     allianzdirect: "Allianz Direct",
     inshared: "InShared",
+    cuk: "CUK Ubezpieczenia",
   };
 
   // Rynek przechwyconego flow (kraj strony/aplikacji). Każdy nowy site → dopisz tutaj.
@@ -84,6 +85,7 @@
     laka: "GB",
     allianzdirect: "DE",
     inshared: "NL",
+    cuk: "PL",
   };
 
   // Strony ukryte w galerii (pliki i wpisy w images.json zostają). Aby przywrócić — usuń id z listy.
